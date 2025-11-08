@@ -1,0 +1,903 @@
+WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'ambient-light-sensor'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'battery'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'execution-while-not-rendered'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'execution-while-out-of-viewport'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'layout-animations'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'legacy-image-formats'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'navigation-override'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'oversized-images'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'publickey-credentials'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'speaker-selection'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'unoptimized-images'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Unrecognized feature: 'unsized-media'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Allow attribute will take precedence over 'allowfullscreen'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar1lm%3A:32 Allow attribute will take precedence over 'allowpaymentrequest'.Understand this warning
+replit-dev-banner.js:1  Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginUnderstand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ WebSocket connection to 'wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/?token=jmFYdRht1gKt' failed: 
+setupWebSocket @ 49c35d5d-3778-4be4-a…ev/@vite/client:536Understand this error
+49c35d5d-3778-4be4-a…ev/@vite/client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=jmFYdRht1gKt' is invalid.
+    at setupWebSocket (49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/@vite/client:536:19)
+    at fallback (49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/@vite/client:509:16)
+    at WebSocket.<anonymous> (49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/@vite/client:555:7)Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🔗 Attempting WebSocket connection to: wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/ws
+ 🎵 SynthAudioEngine: Audio context initialized
+ 🎵 Global AudioPlayer instance created for UI sounds
+me:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+/public/js/beacon.js:1  Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginUnderstand this error
+ ✅ WebSocket connected to: wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/ws
+api.cdp.coinbase.com/platform/v2/embedded-wallet-api/projects/e7dba280-97b8-4a0b-815d-1ff2dc93106d/auth/refresh:1  Failed to load resource: the server responded with a status of 401 ()Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+api.cdp.coinbase.com/platform/v2/embedded-wallet-api/projects/e7dba280-97b8-4a0b-815d-1ff2dc93106d/auth/logout:1  Failed to load resource: the server responded with a status of 401 ()Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ ⚠️ WebSocket handshake taking longer than expected - no initial message received within 10s
+(anonymous) @ injected.js:27Understand this warning
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🔄 CoinbaseWalletConnection rendered, modal open: true
+ `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+(anonymous) @ injected.js:27Understand this error
+ Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ injected.js:27Understand this warning
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+me:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+ 💭 No existing session found - user will need to authenticate with Coinbase wallet
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🔄 CoinbaseWalletConnection rendered, modal open: false
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🔄 CoinbaseWalletConnection rendered, modal open: false
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🔄 CoinbaseWalletConnection rendered, modal open: false
+ 🔧 DEV BYPASS - Using test wallet: 0xDEVnip5d30000000000000000000000000000000
+ 🎮 Wallet authenticated, connecting to game... 0xDEVnip5d30000000000000000000000000000000
+ 🔗 Wallet connected: 0xDEVnip5d30000000000000000000000000000000
+ 🎵 Initializing global audio player...
+ BJS - [19:44:10]: Babylon.js v8.34.0 - WebGL2 - Parallel shader compilation
+ ✅ Scene initialized with minimal lighting (2 base lights + up to 7 from city)
+ 🎵 SynthAudioEngine: Audio context initialized
+ 🌃 Creating cyberpunk city environment...
+ 🏙️ Generating optimized cyberpunk city...
+ ✅ Created 84 streetlight poles with only 6 actual point lights
+ ✅ Cyberpunk city atmospheric effects applied (fog only, no extra lights)
+ ✅ Cyberpunk city generated: Object
+ Loading for sale sign model...
+ 🎉 WebSocket handshake completed - received first message
+ 🎉 Account initialized - connected to world
+ 🎮 Player data: Object
+ 👥 Players list: Array(2)
+ 🎮 Creating new animated character for player: 0xDEVnip5d30000000000000000000000000000000
+ ✅ Created SUPER BRIGHT magenta fallback character: 30x60x20 units + head
+ ✅ Created immediate placeholder character for 0xDEVnip5d30000000000000000000000000000000
+ ✅ Registered character mesh for 0xDEVnip5d30000000000000000000000000000000 in playerMeshes map
+ 🎮 Loading GLB models to replace placeholder character
+ 🗑️ Removed 2 placeholder meshes
+ 🔄 Loading walk animation from Character Rig_Walk_1_1762209988600.glb...
+ 🔄 Loading run animation from Character Rig_Run_1_1762209988599.glb...
+ 🔄 Loading jump animation from Character Rig_Jump_1_1762209988600.glb...
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ For sale sign model loaded successfully 5 meshes
+49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/api/inventory/0xDEVnip5d30000000000000000000000000000000/xp:1  Failed to load resource: the server responded with a status of 400 (Bad Request)Understand this error
+ ✅ Session created successfully: 5738c263-d14e-4f1c-a413-ef8d551e481e
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ ✅ Loaded walk: 7 meshes, 1 skeletons
+ ✅ Skeleton configured for walk: 368 bones, texture-based storage enabled
+ ✅ Replaced materials for walk with shared simple material (no lights)
+ ✅ Animation loaded for walk: 1101 animations
+ ✅ Loaded run: 7 meshes, 1 skeletons
+ ✅ Skeleton configured for run: 368 bones, texture-based storage enabled
+ ✅ Replaced materials for run with shared simple material (no lights)
+ ✅ Animation loaded for run: 1104 animations
+ ✅ Loaded jump: 7 meshes, 1 skeletons
+ ✅ Skeleton configured for jump: 368 bones, texture-based storage enabled
+ ✅ Replaced materials for jump with shared simple material (no lights)
+ ✅ Animation loaded for jump: 1101 animations
+ ✅ Character animations loaded successfully. Models: 3, Animations: 3
+    - walk: 6 child meshes
+    - run: 6 child meshes
+    - jump: 6 child meshes
+ ✅ Enabled walk model for idle state (0 child meshes)
+    Root mesh enabled: true, Walk model enabled: true
+ 🎬 Animation walk for state idle: paused
+ ✅ Character initialized in idle state - using GLB models
+ ✅ Animated character GLB models loaded successfully for player: 0xDEVnip5d30000000000000000000000000000000
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 301.9)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → walk (speed: 33.8)
+ 🎬 Animation walk for state walk: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: walk → run (speed: 256.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → walk (speed: 39.0)
+ 🎬 Animation walk for state walk: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: walk → run (speed: 60.0)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → walk (speed: 15.0)
+ 🎬 Animation walk for state walk: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: walk → run (speed: 249.3)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 385.7)
+ 🎬 Animation run for state run: playing
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1714.3)
+ 🎬 Animation run for state run: playing
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 942.8)
+ 🎬 Animation run for state run: playing
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 942.8)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 942.8)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 848.5)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 942.8)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 606.1)
+ 🎬 Animation run for state run: playing
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 606.1)
+ 🎬 Animation run for state run: playing
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 848.5)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 707.1)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 942.8)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1060.7)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 942.8)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 848.5)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1414.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: idle → run (speed: 1212.2)
+ 🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused

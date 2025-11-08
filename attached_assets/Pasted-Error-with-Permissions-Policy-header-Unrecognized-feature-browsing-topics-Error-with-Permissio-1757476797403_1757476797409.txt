@@ -1,0 +1,153 @@
+Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'.
+Error with Permissions-Policy header: Unrecognized feature: 'run-ad-auction'.
+Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'join-ad-interest-group'.
+Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.
+Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.
+Error with Permissions-Policy header: Unrecognized feature: 'private-aggregation'.
+Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'.
+client:536 WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/?token=CKzkBl-KaFJJ' failed: 
+setupWebSocket @ client:536
+(anonymous) @ client:531
+client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=CKzkBl-KaFJJ' is invalid.
+    at setupWebSocket (client:536:19)
+    at fallback (client:509:16)
+    at WebSocket.<anonymous> (client:555:7)
+setupWebSocket @ client:536
+fallback @ client:509
+(anonymous) @ client:555
+chunk-RPCDYKBN.js?v=2e75dc0d:21551 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+use-websocket.ts:28 WebSocket connected
+game.tsx:235 Tipping contract initialized!
+@radix-ui_react-dialog.js?v=2e75dc0d:1410 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ @radix-ui_react-dialog.js?v=2e75dc0d:1410
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+tipping-contract.ts:303 Failed to get received tips, returning empty array: Error: could not coalesce error (error={ "code": -32000, "data": { "method": "eth_getLogs" }, "message": "Missing or invalid parameters." }, payload={ "id": 11, "jsonrpc": "2.0", "method": "eth_getLogs", "params": [ { "address": "0xd9145cce52d386f254917e481eb44e9943f39138", "fromBlock": "0x1d69574", "toBlock": "latest", "topics": [ "0x981a5763d79e2ce003fc0775cd913962b6959559e89eac108dd58de1fc6d86ab", null, "0x000000000000000000000000bfe8923b45ef4c7b37a5d12f1f5ca538eb6884bc" ] } ] }, code=UNKNOWN_ERROR, version=6.15.0)
+    at makeError (ethers.js?v=2e75dc0d:337:15)
+    at _BrowserProvider.getRpcError (ethers.js?v=2e75dc0d:19348:12)
+    at _BrowserProvider.getRpcError (ethers.js?v=2e75dc0d:21728:18)
+    at ethers.js?v=2e75dc0d:19482:27
+getReceivedTips @ tipping-contract.ts:303
+await in getReceivedTips
+loadTipsData @ tips-management-modal.tsx:36
+(anonymous) @ tips-management-modal.tsx:69
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+@radix-ui_react-dialog.js?v=2e75dc0d:1410 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ @radix-ui_react-dialog.js?v=2e75dc0d:1410
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+@radix-ui_react-dialog.js?v=2e75dc0d:1410 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ @radix-ui_react-dialog.js?v=2e75dc0d:1410
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+tipping-contract.ts:303 Failed to get received tips, returning empty array: Error: could not coalesce error (error={ "code": -32000, "data": { "method": "eth_getLogs" }, "message": "Missing or invalid parameters." }, payload={ "id": 28, "jsonrpc": "2.0", "method": "eth_getLogs", "params": [ { "address": "0xd9145cce52d386f254917e481eb44e9943f39138", "fromBlock": "0x1d69580", "toBlock": "latest", "topics": [ "0x981a5763d79e2ce003fc0775cd913962b6959559e89eac108dd58de1fc6d86ab", null, "0x000000000000000000000000bfe8923b45ef4c7b37a5d12f1f5ca538eb6884bc" ] } ] }, code=UNKNOWN_ERROR, version=6.15.0)
+    at makeError (ethers.js?v=2e75dc0d:337:15)
+    at _BrowserProvider.getRpcError (ethers.js?v=2e75dc0d:19348:12)
+    at _BrowserProvider.getRpcError (ethers.js?v=2e75dc0d:21728:18)
+    at ethers.js?v=2e75dc0d:19482:27
+getReceivedTips @ tipping-contract.ts:303
+await in getReceivedTips
+loadTipsData @ tips-management-modal.tsx:36
+(anonymous) @ tips-management-modal.tsx:69
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+@radix-ui_react-dialog.js?v=2e75dc0d:1410 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ @radix-ui_react-dialog.js?v=2e75dc0d:1410
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+tipping-contract.ts:303 Failed to get received tips, returning empty array: Error: could not coalesce error (error={ "code": -32000, "data": { "method": "eth_getLogs" }, "message": "Missing or invalid parameters." }, payload={ "id": 55, "jsonrpc": "2.0", "method": "eth_getLogs", "params": [ { "address": "0xd9145cce52d386f254917e481eb44e9943f39138", "fromBlock": "0x1d6958e", "toBlock": "latest", "topics": [ "0x981a5763d79e2ce003fc0775cd913962b6959559e89eac108dd58de1fc6d86ab", null, "0x000000000000000000000000bfe8923b45ef4c7b37a5d12f1f5ca538eb6884bc" ] } ] }, code=UNKNOWN_ERROR, version=6.15.0)
+    at makeError (ethers.js?v=2e75dc0d:337:15)
+    at _BrowserProvider.getRpcError (ethers.js?v=2e75dc0d:19348:12)
+    at _BrowserProvider.getRpcError (ethers.js?v=2e75dc0d:21728:18)
+    at ethers.js?v=2e75dc0d:19482:27
+getReceivedTips @ tipping-contract.ts:303
+await in getReceivedTips
+loadTipsData @ tips-management-modal.tsx:36
+(anonymous) @ tips-management-modal.tsx:69
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627
+@radix-ui_react-dialog.js?v=2e75dc0d:1410 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ @radix-ui_react-dialog.js?v=2e75dc0d:1410
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=2e75dc0d:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=2e75dc0d:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=2e75dc0d:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=2e75dc0d:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=2e75dc0d:19447
+commitRootImpl @ chunk-RPCDYKBN.js?v=2e75dc0d:19416
+commitRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:19277
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=2e75dc0d:18895
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=2e75dc0d:9119
+(anonymous) @ chunk-RPCDYKBN.js?v=2e75dc0d:18627

@@ -1,0 +1,24 @@
+﻿# Replit state - DO NOT commit
+.local/
+.config/
+.cache/
+.upm/
+.breakpoints
+replit.nix
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+.next/
+
+# Environment
+.env*
+
+# Logs
+*.log
+
+# OS
+.DS_Store

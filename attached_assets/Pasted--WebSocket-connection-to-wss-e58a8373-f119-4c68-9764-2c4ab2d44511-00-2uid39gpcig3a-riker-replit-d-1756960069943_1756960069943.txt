@@ -1,0 +1,40 @@
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/?token=dpDimnZ_aJwD' failed: 
+setupWebSocket @ /@vite/client:536
+/@vite/client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=dpDimnZ_aJwD' is invalid.
+    at setupWebSocket (/@vite/client:536:19)
+    at fallback (/@vite/client:509:16)
+    at WebSocket.<anonymous> (/@vite/client:555:7)
+ Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+ WebSocket connected
+ WebSocket disconnected 1006 
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws' failed: 
+(anonymous) @ /src/hooks/use-websocket.ts:13
+ WebSocket error: Event
+ws.onerror @ /src/hooks/use-websocket.ts:52
+ WebSocket disconnected 1006 
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws' failed: 
+(anonymous) @ /src/hooks/use-websocket.ts:13
+ WebSocket error: Event
+ws.onerror @ /src/hooks/use-websocket.ts:52
+ WebSocket disconnected 1006 
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws' failed: 
+(anonymous) @ /src/hooks/use-websocket.ts:13
+ WebSocket error: Event
+ws.onerror @ /src/hooks/use-websocket.ts:52
+ WebSocket disconnected 1006 
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws' failed: 
+(anonymous) @ /src/hooks/use-websocket.ts:13
+ WebSocket error: Event
+ws.onerror @ /src/hooks/use-websocket.ts:52
+ WebSocket disconnected 1006 
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws' failed: 
+(anonymous) @ /src/hooks/use-websocket.ts:13
+ WebSocket error: Event
+ws.onerror @ /src/hooks/use-websocket.ts:52
+ WebSocket disconnected 1006 
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws' failed: 
+(anonymous) @ /src/hooks/use-websocket.ts:13
+ WebSocket error: Event
+ws.onerror @ /src/hooks/use-websocket.ts:52
+ WebSocket disconnected 1006 
+ WebSocket connected

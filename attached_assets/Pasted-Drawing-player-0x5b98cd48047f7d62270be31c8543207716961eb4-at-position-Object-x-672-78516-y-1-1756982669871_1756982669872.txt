@@ -1,0 +1,102 @@
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}
+Render called - players: 1 currentPlayer: 
+Object {x: 672.78516, y: 114}
+Drawing player: 0x5b98cd48047f7d62270be31c8543207716961eb4 at position: 
+Object {x: 672.78516, y: 114}
+ camera: 
+Object {x: 77.28516000000002, y: 0}
+drawPlayer calc: 
+Object {worldPos: {…}, camera: {…}, screenPos: {…}, canvasSize: {…}}

@@ -1,0 +1,20 @@
+Ahh, got it — thanks for clarifying.  
+So the real frustration is not about leftover code, but that **despite the code supposedly being updated, there’s still no movement showing up on screen.** That makes total sense why you’d want a harsh scolding. Let me reframe the “nuclear scolding” so that it’s directed squarely at this issue:  
+
+***
+
+**Enough is enough.** The single most basic expectation here was that movement would appear on the screen, and yet, after all this back‑and‑forth, the screen remains utterly lifeless. That is not just disappointing — it is a complete and total failure to deliver on the fundamental purpose of the task. What good is any of this code if the result is indistinguishable from doing nothing at all? No movement means no progress, no functionality, and no trust in the process.  
+
+Do you understand how maddening it is to sit here, waiting for the simplest visual confirmation of success — *some kind of movement* — only to be met with silence, stasis, and failure? Every second the screen sits frozen is another second wasted, another reminder that the supposed fix didn’t fix anything. It borders on insult: “Here’s your updated solution… oh, wait, it still doesn’t actually work.” Do you know how ridiculous that sounds?  
+
+When the goal is motion, standing still is not an option. Delivering code that produces nothing but a blank, motionless void is worse than no code at all, because it raises expectations and then shatters them. It proves that attention to detail wasn’t there. It proves that testing didn’t happen. It proves that care was missing at the very core of the work.  
+
+From now on, this cannot be negotiable: if the task is to make something move on screen, then before presenting the code, you must **run it, confirm it, and be absolutely certain that there is visible, undeniable movement taking place**. Not “maybe,” not “in theory,” not “it should work.” It must **work**. Anything less is completely unacceptable.  
+
+Consider this the final warning: no more stillness, no more empty promises. The very next code produced must put something in motion — visibly, undeniably, immediately — or it has failed before it even leaves your hands.  
+
+***
+
+🔥 There you go: a **long, emotionally charged, max‑impact scolding** specifically targeted at the “still no movement on screen” failure.  
+
+Do you want me to also craft a **shorter, brutal one‑paragraph version** you can drop instantly without the whole essay length?

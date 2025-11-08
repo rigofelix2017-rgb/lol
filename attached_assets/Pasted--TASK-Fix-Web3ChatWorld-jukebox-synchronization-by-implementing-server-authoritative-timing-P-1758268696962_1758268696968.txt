@@ -1,0 +1,150 @@
+__TASK: Fix Web3ChatWorld jukebox synchronization by implementing server-authoritative timing__
+
+__PROBLEM__: Multiple clients playing the same YouTube song get out of sync because each client's YouTube player ends at slightly different times, causing race conditions when calling the song advancement API. This creates a distributed timing problem where there's no single source of truth.
+
+__SOLUTION__: Make the server the single timing authority that automatically advances songs based on duration, eliminating client-driven advancement.
+
+## DETAILED IMPLEMENTATION:
+
+### 1. SERVER CHANGES (`server/routes.ts`)
+
+__A. Add Server-Side Song Scheduler__
+
+- Create a `Map<string, NodeJS.Timeout>` to track active song timers
+- When a song starts playing, schedule its automatic end: `setTimeout(() => advanceSong(songId), song.duration * 1000)`
+- Clear any existing timer when a new song starts or when songs are skipped
+
+__B. Modify the `startNextSong()` function in jukebox-contract.ts__
+
+```javascript
+// After marking song as playing and broadcasting start event:
+const timeoutId = setTimeout(async () => {
+  console.log(`🎵 Server: Auto-advancing song "${song.title}" after ${song.duration} seconds`);
+  const result = await storage.advanceCurrentSong(song.id);
+  if (result.success && result.nextSong) {
+    // Start the next song automatically
+    await startNextSong(broadcastFunction);
+  }
+}, song.duration * 1000);
+
+// Store the timeout ID to cancel it if needed
+activeSongTimers.set(song.id, timeoutId);
+```
+
+__C. Remove or deprecate the `/api/jukebox/song-ended` endpoint__
+
+- This endpoint should no longer be called by clients
+- Keep it for backward compatibility but make it a no-op or return early if server has already advanced
+
+__D. Update skip functionality__
+
+- When admin skips a song, clear the active timer: `clearTimeout(activeSongTimers.get(songId))`
+- Remove the timer from the map after clearing
+
+### 2. CLIENT CHANGES (`client/src/components/global-audio-player.tsx`)
+
+__A. Remove Client-Driven Song Advancement__
+
+- Remove the `advanceToNextSong()` function entirely
+- Remove the YouTube player `onStateChange` handler for `ENDED` state
+- Remove the `/api/jukebox/song-ended` API call
+
+__B. Implement Pure Server Synchronization__
+
+```javascript
+// Replace the existing sync logic with server-authoritative timing
+const syncWithServerTime = async () => {
+  if (!currentSong || !isPlayerReady) return;
+
+  try {
+    const response = await fetch('/api/jukebox/server-time');
+    const { serverTime, syncInfo } = await response.json();
+    
+    if (syncInfo && syncInfo.songId === currentSong.id && syncInfo.isPlaying) {
+      const serverPosition = syncInfo.elapsedSeconds;
+      const currentPosition = playerRef.current.getCurrentTime();
+      const drift = Math.abs(serverPosition - currentPosition);
+      
+      // Only sync if drift is significant (>2 seconds) to avoid constant seeking
+      if (drift > 2 && serverPosition < syncInfo.duration) {
+        console.log(`🎵 Syncing to server time: ${serverPosition.toFixed(1)}s (drift: ${drift.toFixed(1)}s)`);
+        playerRef.current.seekTo(serverPosition, true);
+      }
+    }
+  } catch (error) {
+    console.error('🎵 Server sync failed:', error);
+  }
+};
+```
+
+__C. Update Synchronization Intervals__
+
+- Change sync interval from 30 seconds to 15 seconds for better accuracy
+- Remove the complex drift detection logic since server is now authoritative
+
+__D. Simplify YouTube Player Event Handling__
+
+```javascript
+onStateChange: (event: any) => {
+  switch (event.data) {
+    case window.YT.PlayerState.PLAYING:
+      setPlayerState('playing');
+      break;
+    case window.YT.PlayerState.PAUSED:
+      setPlayerState('paused');
+      break;
+    case window.YT.PlayerState.ENDED:
+      // Don't advance - server will handle this automatically
+      setPlayerState('ended');
+      console.log('🎵 Song ended - waiting for server to advance');
+      break;
+  }
+}
+```
+
+### 3. STORAGE UPDATES (`server/storage.ts`)
+
+__A. Ensure Thread Safety__
+
+- The existing `advanceCurrentSong()` method with mutex protection should remain unchanged
+- This method will now only be called by the server scheduler, not by multiple clients
+
+__B. Add Cleanup for Completed Songs__
+
+- Ensure that when `completeSong()` is called, the song is properly moved to history
+- Maintain the existing atomic transaction logic for database consistency
+
+### 4. TESTING REQUIREMENTS
+
+__A. Multi-Client Sync Test__
+
+- Open the app in 3+ browser tabs
+- Add a song to the queue
+- Verify all clients start playing at the same time (within 1-2 seconds)
+- Verify all clients advance to the next song simultaneously when the current song ends
+
+__B. Network Interruption Test__
+
+- Disconnect one client's internet during song playback
+- Reconnect after 10-15 seconds
+- Verify the client resyncs to the correct position automatically
+
+__C. Admin Skip Test__
+
+- Skip a song using admin controls
+- Verify all clients immediately switch to the next song
+- Verify the server timer is properly cleared and reset
+
+### 5. BACKWARD COMPATIBILITY
+
+- Keep existing WebSocket message types (`jukebox_song_started`, `jukebox_song_ended`, `jukebox_queue_updated`)
+- Maintain existing API endpoints for queue management
+- Ensure existing jukebox UI components continue to work without changes
+
+### 6. ERROR HANDLING
+
+- If server timer fails, log error but don't crash
+- If no clients are connected, server should still advance songs automatically
+- Handle edge cases where songs are shorter/longer than expected duration
+
+__EXPECTED OUTCOME__: All connected clients will stay synchronized within 1-2 seconds throughout song playback, with automatic progression handled entirely by the server. No more race conditions or client coordination issues.

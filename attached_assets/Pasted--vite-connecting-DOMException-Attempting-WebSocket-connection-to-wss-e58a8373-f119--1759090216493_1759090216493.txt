@@ -1,0 +1,61 @@
+[vite] connecting...
+DOMException {}
+
+🔗 Attempting WebSocket connection to: wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws
+🎵 SynthAudioEngine: Audio context initialized
+🎵 Global AudioPlayer instance created for UI sounds
+🔗 Attempting WebSocket connection to: wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws
+🎵 SynthAudioEngine: Audio context initialized
+🎵 Global AudioPlayer instance created for UI sounds
+✅ WebSocket connected to: wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws
+⚠️ WebSocket handshake taking longer than expected - no initial message received within 10s
+🔄 CoinbaseWalletConnection rendered, modal open: true
+💭 No existing session found - user will need to authenticate with Coinbase wallet
+🎮 Wallet authenticated, connecting to game... 0x03485cC87Df2f20205Aab55131e7D86CafdF276B
+🔗 Wallet connected: 0x03485cC87Df2f20205Aab55131e7D86CafdF276B
+🎵 Initializing global audio player...
+🎵 SynthAudioEngine: Audio context initialized
+🎉 WebSocket handshake completed - received first message
+🎉 Account initialized - connected to world
+🎮 Player data: 
+Object {id: "0cfb610e-f86a-4c17-8416-28f3738c64b7", walletAddress: "0x03485cC87Df2f20205Aab55131e7D86CafdF276B", displayName: "0x0348...276B", position: {…}, color: "#00FFFF", …}
+👥 Players list: 
+(3) [{…}, {…}, {…}]
+✅ Session created successfully: 104dae09-6cbf-41a8-a82d-c9db249479c7
+🎵 UI: Modal opened
+Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+🎵 UI: Modal opened
+🎵 UI: Button click
+🎵 UI: Modal opened
+Checking balance for token PSX at address 0x4444489570Afd4261d616df00DE1668dAd5F8ceE for user 0x03485cC87Df2f20205Aab55131e7D86CafdF276B
+Raw balance for PSX: 0
+Formatted balance for PSX: 0.0
+🎵 UI: Modal opened
+🎵 UI: Button click
+🎵 UI: Modal opened
+Tip transaction failed: 
+Error {code: "UNKNOWN_ERROR", error: {…}, payload: {…}, shortMessage: "could not coalesce error"}
+code: "UNKNOWN_ERROR"
+error: Object
+payload: Object
+shortMessage: "could not coalesce error"
+message: "could not coalesce error (error={ "code": 4200, "message": "ethers-unsupported: Method eth_blockNumber not supported" }, payload={ "id": 2, "jsonrpc": "2.0", "method": "eth_blockNumber", "params": [ ] }, code=UNKNOWN_ERROR, version=6.15.0)"
+stack: "Error: could not coalesce error (error={ "code": 4200, "message": "ethers-unsupported: Method eth_blockNumber not supported" }, payload={ "id": 2, "jsonrpc": "2.0", "method": "eth_blockNumber", "params": [ ] }, code=UNKNOWN_ERROR, version=6.15.0)↵ at makeError (https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:337:15)↵ at _BrowserProvider.getRpcError (https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:19348:12)↵ at _BrowserProvider.getRpcError (https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:21728:18)↵ at https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:19482:27"
+get stack: ƒ ()
+length: 0
+name: ""
+[[Prototype]]: ƒ ()
+set stack: ƒ ()
+[[Prototype]]: Object
+
+Token tip transaction failed: 
+Error {code: "UNKNOWN_ERROR", error: {…}, payload: {…}, shortMessage: "could not coalesce error"}
+code: "UNKNOWN_ERROR"
+error: Object
+payload: Object
+shortMessage: "could not coalesce error"
+message: "could not coalesce error (error={ "code": 4200, "message": "ethers-unsupported: Method eth_blockNumber not supported" }, payload={ "id": 2, "jsonrpc": "2.0", "method": "eth_blockNumber", "params": [ ] }, code=UNKNOWN_ERROR, version=6.15.0)"
+stack: "Error: could not coalesce error (error={ "code": 4200, "message": "ethers-unsupported: Method eth_blockNumber not supported" }, payload={ "id": 2, "jsonrpc": "2.0", "method": "eth_blockNumber", "params": [ ] }, code=UNKNOWN_ERROR, version=6.15.0)↵ at makeError (https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:337:15)↵ at _BrowserProvider.getRpcError (https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:19348:12)↵ at _BrowserProvider.getRpcError (https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:21728:18)↵ at https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/ethers.js?v=118656f6:19482:27"
+get stack: ƒ ()
+set stack: ƒ ()
+[[Prototype]]: Object

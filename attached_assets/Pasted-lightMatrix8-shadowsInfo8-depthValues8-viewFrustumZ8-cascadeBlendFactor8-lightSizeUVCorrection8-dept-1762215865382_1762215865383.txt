@@ -1,0 +1,736 @@
+lightMatrix8 shadowsInfo8 depthValues8 viewFrustumZ8 cascadeBlendFactor8 lightSizeUVCorrection8 depthCorrection8 penumbraDarkness8 frustumLengths8 vLightData9 vLightDiffuse9 vLightSpecular9 vLightDirection9 vLightWidth9 vLightHeight9 vLightFalloff9 vLightGround9 vSliceData9 vSliceRanges9 lightMatrix9 shadowsInfo9 depthValues9 viewFrustumZ9 cascadeBlendFactor9 lightSizeUVCorrection9 depthCorrection9 penumbraDarkness9 frustumLengths9 vLightData10 vLightDiffuse10 vLightSpecular10 vLightDirection10 vLightWidth10 vLightHeight10 vLightFalloff10 vLightGround10 vSliceData10 vSliceRanges10 lightMatrix10 shadowsInfo10 depthValues10 viewFrustumZ10 cascadeBlendFactor10 lightSizeUVCorrection10 depthCorrection10 penumbraDarkness10 frustumLengths10 vLightData11 vLightDiffuse11 vLightSpecular11 vLightDirection11 vLightWidth11 vLightHeight11 vLightFalloff11 vLightGround11 vSliceData11 vSliceRanges11 lightMatrix11 shadowsInfo11 depthValues11 viewFrustumZ11 cascadeBlendFactor11 lightSizeUVCorrection11 depthCorrection11 penumbraDarkness11 frustumLengths11 vLightData12 vLightDiffuse12 vLightSpecular12 vLightDirection12 vLightWidth12 vLightHeight12 vLightFalloff12 vLightGround12 vSliceData12 vSliceRanges12 lightMatrix12 shadowsInfo12 depthValues12 viewFrustumZ12 cascadeBlendFactor12 lightSizeUVCorrection12 depthCorrection12 penumbraDarkness12 frustumLengths12 vLightData13 vLightDiffuse13 vLightSpecular13 vLightDirection13 vLightWidth13 vLightHeight13 vLightFalloff13 vLightGround
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: Attributes: position normal
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: Defines:
+#define MATERIALPLUGIN_1
+#define DETAILDIRECTUV 0
+#define DETAIL_NORMALBLENDMETHOD 0
+#define VIGNETTEBLENDMODEMULTIPLY
+#define TONEMAPPING 0
+#define SAMPLER3DGREENDEPTH
+#define SAMPLER3DBGRMAP
+#define DIFFUSEDIRECTUV 0
+#define AMBIENTDIRECTUV 0
+#define OPACITYDIRECTUV 0
+#define EMISSIVEDIRECTUV 0
+#define SPECULARDIRECTUV 0
+#define BUMPDIRECTUV 0
+
+
+#define NORMAL
+#define NUM_BONE_INFLUENCERS 0
+#define BonesPerMesh 0
+#define LIGHTMAPDIRECTUV 0
+#define NUM_MORPH_INFLUENCERS 0
+#define ALPHABLEND
+#define PREPASS_COLOR_INDEX -1
+#define PREPASS_IRRADIANCE_INDEX -1
+#define PREPASS_ALBEDO_INDEX -1
+#define PREPASS_ALBEDO_SQRT_INDEX -1
+#define PREPASS_DEPTH_INDEX -1
+#define PREPASS_SCREENSPACE_DEPTH_INDEX -1
+#define PREPASS_NORMALIZED_VIEW_DEPTH_INDEX -1
+#define PREPASS_NORMAL_INDEX -1
+#define PREPASS_WORLD_NORMAL_INDEX -1
+#define PREPASS_POSITION_INDEX -1
+#define PREPASS_LOCAL_POSITION_INDEX -1
+#define PREPASS_VELOCITY_INDEX -1
+#define PREPASS_VELOCITY_LINEAR_INDEX -1
+#define PREPASS_REFLECTIVITY_INDEX -1
+#define SCENE_MRT_COUNT 0
+#define CAMERA_PERSPECTIVE
+#define AREALIGHTSUPPORTED
+#define CLUSTLIGHT_SLICES 0
+#define CLUSTLIGHT_BATCH 0
+#define LIGHT0
+#define DIRLIGHT0
+
+#define HEMILIGHT1
+
+#define DIRLIGHT2
+
+#define POINTLIGHT3
+#define MAXLIGHTCOUNT 89
+#define VERTEX_PULLING_USE_INDEX_BUFFER
+
+#define POINTLIGHT4
+
+#define POINTLIGHT5
+
+#define POINTLIGHT6
+
+#define POINTLIGHT7
+
+#define POINTLIGHT8
+
+#define POINTLIGHT9
+
+#define POINTLIGHT10
+
+#define POINTLIGHT11
+
+#define POINTLIGHT12
+#define LIGHT13
+#define POINTLIGHT13
+#define LIGHT14
+#define POINTLIGHT14
+#define LIGHT15
+#define POINTLIGHT15
+#define LIGHT16
+#define POINTLIGHT16
+#define LIGHT17
+#define POINTLIGHT17
+#define LIGHT18
+#define POINTLIGHT18
+#define LIGHT19
+#define POINTLIGHT19
+#define LIGHT20
+#define POINTLIGHT20
+#define LIGHT21
+#define POINTLIGHT21
+#define LIGHT22
+#define POINTLIGHT22
+#define LIGHT23
+#define POINTLIGHT23
+#define LIGHT24
+#define POINTLIGHT24
+#define LIGHT25
+#define POINTLIGHT25
+#define LIGHT26
+#define POINTLIGHT26
+#define LIGHT27
+#define POINTLIGHT27
+#define LIGHT28
+#define POINTLIGHT28
+#define LIGHT29
+#define POINTLIGHT29
+#define LIGHT30
+#define POINTLIGHT30
+#define LIGHT31
+#define POINTLIGHT31
+#define LIGHT32
+#define POINTLIGHT32
+#define LIGHT33
+#define POINTLIGHT33
+#define LIGHT34
+#define POINTLIGHT34
+#define LIGHT35
+#define POINTLIGHT35
+#define LIGHT36
+#define POINTLIGHT36
+#define LIGHT37
+#define POINTLIGHT37
+#define LIGHT38
+#define POINTLIGHT38
+#define LIGHT39
+#define POINTLIGHT39
+#define LIGHT40
+#define POINTLIGHT40
+#define LIGHT41
+#define POINTLIGHT41
+#define LIGHT42
+#define POINTLIGHT42
+#define LIGHT43
+#define POINTLIGHT43
+#define LIGHT44
+#define POINTLIGHT44
+#define LIGHT45
+#define POINTLIGHT45
+#define LIGHT46
+#define POINTLIGHT46
+#define LIGHT47
+#define POINTLIGHT47
+#define LIGHT48
+#define POINTLIGHT48
+#define LIGHT49
+#define POINTLIGHT49
+#define LIGHT50
+#define POINTLIGHT50
+#define LIGHT51
+#define POINTLIGHT51
+#define LIGHT52
+#define POINTLIGHT52
+#define LIGHT53
+#define POINTLIGHT53
+#define LIGHT54
+#define POINTLIGHT54
+#define LIGHT55
+#define POINTLIGHT55
+#define LIGHT56
+#define POINTLIGHT56
+#define LIGHT57
+#define POINTLIGHT57
+#define LIGHT58
+#define POINTLIGHT58
+#define LIGHT59
+#define POINTLIGHT59
+#define LIGHT60
+#define POINTLIGHT60
+#define LIGHT61
+#define POINTLIGHT61
+#define LIGHT62
+#define POINTLIGHT62
+#define LIGHT63
+#define POINTLIGHT63
+#define LIGHT64
+#define POINTLIGHT64
+#define LIGHT65
+#define POINTLIGHT65
+#define LIGHT66
+#define POINTLIGHT66
+#define LIGHT67
+#define POINTLIGHT67
+#define LIGHT68
+#define POINTLIGHT68
+#define LIGHT69
+#define POINTLIGHT69
+#define LIGHT70
+#define POINTLIGHT70
+#define LIGHT71
+#define POINTLIGHT71
+#define LIGHT72
+#define POINTLIGHT72
+#define LIGHT73
+#define POINTLIGHT73
+#define LIGHT74
+#define POINTLIGHT74
+#define LIGHT75
+#define POINTLIGHT75
+#define LIGHT76
+#define POINTLIGHT76
+#define LIGHT77
+#define POINTLIGHT77
+#define LIGHT78
+#define POINTLIGHT78
+#define LIGHT79
+#define POINTLIGHT79
+#define LIGHT80
+#define POINTLIGHT80
+#define LIGHT81
+#define POINTLIGHT81
+#define LIGHT82
+#define POINTLIGHT82
+#define LIGHT83
+#define POINTLIGHT83
+#define LIGHT84
+#define POINTLIGHT84
+#define LIGHT85
+#define POINTLIGHT85
+#define LIGHT86
+#define POINTLIGHT86
+#define LIGHT87
+#define POINTLIGHT87
+#define LIGHT88
+#define HEMILIGHT88
+
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: Vertex code:
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: #version 300 es
+#define WEBGL2 
+#define MATERIALPLUGIN_1
+#define DETAILDIRECTUV 0
+#define DETAIL_NORMALBLENDMETHOD 0
+#define VIGNETTEBLENDMODEMULTIPLY
+#define TONEMAPPING 0
+#define SAMPLER3DGREENDEPTH
+#define SAMPLER3DBGRMAP
+#define DIFFUSEDIRECTUV 0
+#define AMBIENTDIRECTUV 0
+#define OPACITYDIRECTUV 0
+#define EMISSIVEDIRECTUV 0
+#define SPECULARDIRECTUV 0
+#define BUMPDIRECTUV 0
+
+
+#define NORMAL
+#define NUM_BONE_INFLUENCERS 0
+#define BonesPerMesh 0
+#define LIGHTMAPDIRECTUV 0
+#define NUM_MORPH_INFLUENCERS 0
+#define ALPHABLEND
+#define PREPASS_COLOR_INDEX -1
+#define PREPASS_IRRADIANCE_INDEX -1
+#define PREPASS_ALBEDO_INDEX -1
+#define PREPASS_ALBEDO_SQRT_INDEX -1
+#define PREPASS_DEPTH_INDEX -1
+#define PREPASS_SCREENSPACE_DEPTH_INDEX -1
+#define PREPASS_NORMALIZED_VIEW_DEPTH_INDEX -1
+#define PREPASS_NORMAL_INDEX -1
+#define PREPASS_WORLD_NORMAL_INDEX -1
+#define PREPASS_POSITION_INDEX -1
+#define PREPASS_LOCAL_POSITION_INDEX -1
+#define PREPASS_VELOCITY_INDEX -1
+#define PREPASS_VELOCITY_LINEAR_INDEX -1
+#define PREPASS_REFLECTIVITY_INDEX -1
+#define SCENE_MRT_COUNT 0
+#define CAMERA_PERSPECTIVE
+#define AREALIGHTSUPPORTED
+#define CLUSTLIGHT_SLICES 0
+#define CLUSTLIGHT_BATCH 0
+#define LIGHT0
+#define DIRLIGHT0
+
+#define HEMILIGHT1
+
+#define DIRLIGHT2
+
+#define POINTLIGHT3
+#define MAXLIGHTCOUNT 89
+#define VERTEX_PULLING_USE_INDEX_BUFFER
+
+#define POINTLIGHT4
+
+#define POINTLIGHT5
+
+#define POINTLIGHT6
+
+#define POINTLIGHT7
+
+#define POINTLIGHT8
+
+#define POINTLIGHT9
+
+#define POINTLIGHT10
+
+#define POINTLIGHT11
+
+#define POINTLIGHT12
+#define LIGHT13
+#define POINTLIGHT13
+#define LIGHT14
+#define POINTLIGHT14
+#define LIGHT15
+#define POINTLIGHT15
+#define LIGHT16
+#define POINTLIGHT16
+#define LIGHT17
+#define POINTLIGHT17
+#define LIGHT18
+#define POINTLIGHT18
+#define LIGHT19
+#define POINTLIGHT19
+#define LIGHT20
+#define POINTLIGHT20
+#define LIGHT21
+#define POINTLIGHT21
+#define LIGHT22
+#define POINTLIGHT22
+#define LIGHT23
+#define POINTLIGHT23
+#define LIGHT24
+#define POINTLIGHT24
+#define LIGHT25
+#define POINTLIGHT25
+#define LIGHT26
+#define POINTLIGHT26
+#define LIGHT27
+#define POINTLIGHT27
+#define LIGHT28
+#define POINTLIGHT28
+#define LIGHT29
+#define POINTLIGHT29
+#define LIGHT30
+#define POINTLIGHT30
+#define LIGHT31
+#define POINTLIGHT31
+#define LIGHT32
+#define POINTLIGHT32
+#define LIGHT33
+#define POINTLIGHT33
+#define LIGHT34
+#define POINTLIGHT34
+#define LIGHT35
+#define POINTLIGHT35
+#define LIGHT36
+#define POINTLIGHT36
+#define LIGHT37
+#define POINTLIGHT37
+#define LIGHT38
+#define POINTLIGHT38
+#define LIGHT39
+#define POINTLIGHT39
+#define LIGHT40
+#define POINTLIGHT40
+#define LIGHT41
+#define POINTLIGHT41
+#define LIGHT42
+#define POINTLIGHT42
+#define LIGHT43
+#define POINTLIGHT43
+#define LIGHT44
+#define POINTLIGHT44
+#define LIGHT45
+#define POINTLIGHT45
+#define LIGHT46
+#define POINTLIGHT46
+#define LIGHT47
+#define POINTLIGHT47
+#define LIGHT48
+#define POINTLIGHT48
+#define LIGHT49
+#define POINTLIGHT49
+#define LIGHT50
+#define POINTLIGHT50
+#define LIGHT51
+#define POINTLIGHT51
+#define LIGHT52
+#define POINTLIGHT52
+#define LIGHT53
+#define POINTLIGHT53
+#define LIGHT54
+#define POINTLIGHT54
+#define LIGHT55
+#define POINTLIGHT55
+#define LIGHT56
+#define POINTLIGHT56
+#define LIGHT57
+#define POINTLIGHT57
+#define LIGHT58
+#define POINTLIGHT58
+#define LIGHT59
+#define POINTLIGHT59
+#define LIGHT60
+#define POINTLIGHT60
+#define LIGHT61
+#define POINTLIGHT61
+#define LIGHT62
+#define POINTLIGHT62
+#define LIGHT63
+#define POINTLIGHT63
+#define LIGHT64
+#define POINTLIGHT64
+#define LIGHT65
+#define POINTLIGHT65
+#define LIGHT66
+#define POINTLIGHT66
+#define LIGHT67
+#define POINTLIGHT67
+#define LIGHT68
+#define POINTLIGHT68
+#define LIGHT69
+#define POINTLIGHT69
+#define LIGHT70
+#define POINTLIGHT70
+#define LIGHT71
+#define POINTLIGHT71
+#define LIGHT72
+#define POINTLIGHT72
+#define LIGHT73
+#define POINTLIGHT73
+#define LIGHT74
+#define POINTLIGHT74
+#define LIGHT75
+#define POINTLIGHT75
+#define LIGHT76
+#define POINTLIGHT76
+#define LIGHT77
+#define POINTLIGHT77
+#define LIGHT78
+#define POINTLIGHT78
+#define LIGHT79
+#define POINTLIGHT79
+#define LIGHT80
+#define POINTLIGHT80
+#define LIGHT81
+#define POINTLIGHT81
+#define LIGHT82
+#define POINTLIGHT82
+#define LIGHT83
+#define POINTLIGHT83
+#define LIGHT84
+#define POINTLIGHT84
+#define LIGHT85
+#define POINTLIGHT85
+#define LIGHT86
+#define POINTLIGHT86
+#define LIGHT87
+#define POINTLIGHT87
+#define LIGHT88
+#define HEMILIGHT88
+
+#define SHADER_NAME vertex:default
+precision highp float;
+#define CUSTOM_VERTEX_EXTENSION
+layout(std140,column_major) uniform;
+uniform Material
+{vec4 diffuseLeftColor;
+vec4 diffuseRightColor;
+vec4 opacityParts;
+vec4 reflectionLeftColor;
+vec4 reflectionRightColor;
+vec4 refractionLeftColor;
+vec4 refractionRightColor;
+vec4 emissiveLeftColor;
+vec4 emissiveRightColor;
+vec2 vDiffuseInfos;
+vec2 vAmbientInfos;
+vec2 vOpacityInfos;
+vec2 vEmissiveInfos;
+vec2 vLightmapInfos;
+vec2 vSpecularInfos;
+vec3 vBumpInfos;
+mat4 diffuseMatrix;
+mat4 ambientMatrix;
+mat4 opacityMatrix;
+mat4 emissiveMatrix;
+mat4 lightmapMatrix;
+mat4 specularMatrix;
+mat4 bumpMatr
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: Fragment code:
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: #version 300 es
+#define WEBGL2 
+#define MATERIALPLUGIN_1
+#define DETAILDIRECTUV 0
+#define DETAIL_NORMALBLENDMETHOD 0
+#define VIGNETTEBLENDMODEMULTIPLY
+#define TONEMAPPING 0
+#define SAMPLER3DGREENDEPTH
+#define SAMPLER3DBGRMAP
+#define DIFFUSEDIRECTUV 0
+#define AMBIENTDIRECTUV 0
+#define OPACITYDIRECTUV 0
+#define EMISSIVEDIRECTUV 0
+#define SPECULARDIRECTUV 0
+#define BUMPDIRECTUV 0
+
+
+#define NORMAL
+#define NUM_BONE_INFLUENCERS 0
+#define BonesPerMesh 0
+#define LIGHTMAPDIRECTUV 0
+#define NUM_MORPH_INFLUENCERS 0
+#define ALPHABLEND
+#define PREPASS_COLOR_INDEX -1
+#define PREPASS_IRRADIANCE_INDEX -1
+#define PREPASS_ALBEDO_INDEX -1
+#define PREPASS_ALBEDO_SQRT_INDEX -1
+#define PREPASS_DEPTH_INDEX -1
+#define PREPASS_SCREENSPACE_DEPTH_INDEX -1
+#define PREPASS_NORMALIZED_VIEW_DEPTH_INDEX -1
+#define PREPASS_NORMAL_INDEX -1
+#define PREPASS_WORLD_NORMAL_INDEX -1
+#define PREPASS_POSITION_INDEX -1
+#define PREPASS_LOCAL_POSITION_INDEX -1
+#define PREPASS_VELOCITY_INDEX -1
+#define PREPASS_VELOCITY_LINEAR_INDEX -1
+#define PREPASS_REFLECTIVITY_INDEX -1
+#define SCENE_MRT_COUNT 0
+#define CAMERA_PERSPECTIVE
+#define AREALIGHTSUPPORTED
+#define CLUSTLIGHT_SLICES 0
+#define CLUSTLIGHT_BATCH 0
+#define LIGHT0
+#define DIRLIGHT0
+
+#define HEMILIGHT1
+
+#define DIRLIGHT2
+
+#define POINTLIGHT3
+#define MAXLIGHTCOUNT 89
+#define VERTEX_PULLING_USE_INDEX_BUFFER
+
+#define POINTLIGHT4
+
+#define POINTLIGHT5
+
+#define POINTLIGHT6
+
+#define POINTLIGHT7
+
+#define POINTLIGHT8
+
+#define POINTLIGHT9
+
+#define POINTLIGHT10
+
+#define POINTLIGHT11
+
+#define POINTLIGHT12
+#define LIGHT13
+#define POINTLIGHT13
+#define LIGHT14
+#define POINTLIGHT14
+#define LIGHT15
+#define POINTLIGHT15
+#define LIGHT16
+#define POINTLIGHT16
+#define LIGHT17
+#define POINTLIGHT17
+#define LIGHT18
+#define POINTLIGHT18
+#define LIGHT19
+#define POINTLIGHT19
+#define LIGHT20
+#define POINTLIGHT20
+#define LIGHT21
+#define POINTLIGHT21
+#define LIGHT22
+#define POINTLIGHT22
+#define LIGHT23
+#define POINTLIGHT23
+#define LIGHT24
+#define POINTLIGHT24
+#define LIGHT25
+#define POINTLIGHT25
+#define LIGHT26
+#define POINTLIGHT26
+#define LIGHT27
+#define POINTLIGHT27
+#define LIGHT28
+#define POINTLIGHT28
+#define LIGHT29
+#define POINTLIGHT29
+#define LIGHT30
+#define POINTLIGHT30
+#define LIGHT31
+#define POINTLIGHT31
+#define LIGHT32
+#define POINTLIGHT32
+#define LIGHT33
+#define POINTLIGHT33
+#define LIGHT34
+#define POINTLIGHT34
+#define LIGHT35
+#define POINTLIGHT35
+#define LIGHT36
+#define POINTLIGHT36
+#define LIGHT37
+#define POINTLIGHT37
+#define LIGHT38
+#define POINTLIGHT38
+#define LIGHT39
+#define POINTLIGHT39
+#define LIGHT40
+#define POINTLIGHT40
+#define LIGHT41
+#define POINTLIGHT41
+#define LIGHT42
+#define POINTLIGHT42
+#define LIGHT43
+#define POINTLIGHT43
+#define LIGHT44
+#define POINTLIGHT44
+#define LIGHT45
+#define POINTLIGHT45
+#define LIGHT46
+#define POINTLIGHT46
+#define LIGHT47
+#define POINTLIGHT47
+#define LIGHT48
+#define POINTLIGHT48
+#define LIGHT49
+#define POINTLIGHT49
+#define LIGHT50
+#define POINTLIGHT50
+#define LIGHT51
+#define POINTLIGHT51
+#define LIGHT52
+#define POINTLIGHT52
+#define LIGHT53
+#define POINTLIGHT53
+#define LIGHT54
+#define POINTLIGHT54
+#define LIGHT55
+#define POINTLIGHT55
+#define LIGHT56
+#define POINTLIGHT56
+#define LIGHT57
+#define POINTLIGHT57
+#define LIGHT58
+#define POINTLIGHT58
+#define LIGHT59
+#define POINTLIGHT59
+#define LIGHT60
+#define POINTLIGHT60
+#define LIGHT61
+#define POINTLIGHT61
+#define LIGHT62
+#define POINTLIGHT62
+#define LIGHT63
+#define POINTLIGHT63
+#define LIGHT64
+#define POINTLIGHT64
+#define LIGHT65
+#define POINTLIGHT65
+#define LIGHT66
+#define POINTLIGHT66
+#define LIGHT67
+#define POINTLIGHT67
+#define LIGHT68
+#define POINTLIGHT68
+#define LIGHT69
+#define POINTLIGHT69
+#define LIGHT70
+#define POINTLIGHT70
+#define LIGHT71
+#define POINTLIGHT71
+#define LIGHT72
+#define POINTLIGHT72
+#define LIGHT73
+#define POINTLIGHT73
+#define LIGHT74
+#define POINTLIGHT74
+#define LIGHT75
+#define POINTLIGHT75
+#define LIGHT76
+#define POINTLIGHT76
+#define LIGHT77
+#define POINTLIGHT77
+#define LIGHT78
+#define POINTLIGHT78
+#define LIGHT79
+#define POINTLIGHT79
+#define LIGHT80
+#define POINTLIGHT80
+#define LIGHT81
+#define POINTLIGHT81
+#define LIGHT82
+#define POINTLIGHT82
+#define LIGHT83
+#define POINTLIGHT83
+#define LIGHT84
+#define POINTLIGHT84
+#define LIGHT85
+#define POINTLIGHT85
+#define LIGHT86
+#define POINTLIGHT86
+#define LIGHT87
+#define POINTLIGHT87
+#define LIGHT88
+#define HEMILIGHT88
+
+#define SHADER_NAME fragment:default
+precision highp float;
+#define CUSTOM_FRAGMENT_EXTENSION
+layout(std140,column_major) uniform;
+uniform Material
+{vec4 diffuseLeftColor;
+vec4 diffuseRightColor;
+vec4 opacityParts;
+vec4 reflectionLeftColor;
+vec4 reflectionRightColor;
+vec4 refractionLeftColor;
+vec4 refractionRightColor;
+vec4 emissiveLeftColor;
+vec4 emissiveRightColor;
+vec2 vDiffuseInfos;
+vec2 vAmbientInfos;
+vec2 vOpacityInfos;
+vec2 vEmissiveInfos;
+vec2 vLightmapInfos;
+vec2 vSpecularInfos;
+vec3 vBumpInfos;
+mat4 diffuseMatrix;
+mat4 ambientMatrix;
+mat4 opacityMatrix;
+mat4 emissiveMatrix;
+mat4 lightmapMatrix;
+mat4 specularMatrix;
+mat4 bump
+(anonymous) @ injected.js:27Understand this error
+ BJS - [18:23:46]: Error: VERTEX shader uniform block count exceeds GL_MAX_VERTEX_UNIFORM_BUFFERS (12)

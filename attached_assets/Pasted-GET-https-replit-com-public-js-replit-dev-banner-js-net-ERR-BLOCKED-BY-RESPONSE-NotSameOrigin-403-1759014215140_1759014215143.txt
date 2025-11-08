@@ -1,0 +1,124 @@
+GET https://replit.com/public/js/replit-dev-banner.js net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin 403 (Forbidden)
+[NEW] Explain Console errors by using Copilot in Edge: click
+         
+         to explain an error. 
+        Learn more
+        Don't show again
+client:536  WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/?token=phhWnaYE8fVv' failed: Error during WebSocket handshake: Unexpected response code: 400
+setupWebSocket @ client:536
+(anonymous) @ client:531
+client:536  Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=phhWnaYE8fVv' is invalid.
+    at setupWebSocket (client:536:19)
+    at fallback (client:509:16)
+    at WebSocket.<anonymous> (client:555:7)
+setupWebSocket @ client:536
+fallback @ client:509
+(anonymous) @ client:555
+react-dom.development.js:29895 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+browser-external:buffer:9  Module "buffer" has been externalized for browser compatibility. Cannot access "buffer.Buffer" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+get @ browser-external:buffer:9
+(anonymous) @ bn.js:56
+node_modules/bn.js/lib/bn.js @ bn.js:3548
+__require @ chunk-4B2QHNJT.js?v=b8265ed4:15
+(anonymous) @ ed25519.ts:554
+use-websocket.ts:25 🔗 Attempting WebSocket connection to: wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws
+synth-audio-engine.ts:49 🎵 SynthAudioEngine: Audio context initialized
+global-audio-player.tsx:52 🎵 Global AudioPlayer instance created for UI sounds
+use-websocket.ts:25 🔗 Attempting WebSocket connection to: wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws
+synth-audio-engine.ts:49 🎵 SynthAudioEngine: Audio context initialized
+global-audio-player.tsx:52 🎵 Global AudioPlayer instance created for UI sounds
+2use-websocket.ts:29 ✅ WebSocket connected to: wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/ws
+App.tsx:48   POST https://api.cdp.coinbase.com/platform/v2/embedded-wallet-api/projects/7d9faa74-9693-407a-a7fc-a763aea1c413/auth/refresh 400 (Bad Request)
+dispatchXhrRequest @ xhr.js:198
+xhr @ xhr.js:15
+dispatchRequest @ dispatchRequest.js:51
+Promise.then
+_request @ Axios.js:163
+request @ Axios.js:40
+wrap @ bind.js:5
+b @ index4.js:42
+l2 @ index2.js:26
+refreshAccessToken @ index.web6.js:160
+_doInitialize @ index.web6.js:139
+p7 @ index.web6.js:21
+ue2 @ index.web5.js:44
+w @ index2.js:10
+getProvider @ index2.js:95
+setup @ index2.js:21
+setup @ createConfig.ts:107
+(anonymous) @ createConfig.ts:71
+createStoreImpl @ vanilla.mjs:19
+createStore2 @ vanilla.mjs:22
+createConfig @ createConfig.ts:67
+(anonymous) @ App.tsx:48
+App.tsx:48   POST https://api.cdp.coinbase.com/platform/v2/embedded-wallet-api/projects/7d9faa74-9693-407a-a7fc-a763aea1c413/auth/logout 400 (Bad Request)
+dispatchXhrRequest @ xhr.js:198
+xhr @ xhr.js:15
+dispatchRequest @ dispatchRequest.js:51
+Promise.then
+_request @ Axios.js:163
+request @ Axios.js:40
+wrap @ bind.js:5
+b @ index4.js:42
+u2 @ index2.js:34
+signOut @ index.web6.js:53
+refreshAccessToken @ index.web6.js:169
+await in refreshAccessToken
+_doInitialize @ index.web6.js:139
+p7 @ index.web6.js:21
+ue2 @ index.web5.js:44
+w @ index2.js:10
+getProvider @ index2.js:95
+setup @ index2.js:21
+setup @ createConfig.ts:107
+(anonymous) @ createConfig.ts:71
+createStoreImpl @ vanilla.mjs:19
+createStore2 @ vanilla.mjs:22
+createConfig @ createConfig.ts:67
+(anonymous) @ App.tsx:48
+2use-websocket.ts:36  ⚠️ WebSocket handshake taking longer than expected - no initial message received within 10s
+(anonymous) @ use-websocket.ts:36
+setTimeout
+ws.onopen @ use-websocket.ts:35
+void-stage-gears-unlocking.tsx:347 Audio file not found: /sounds/mechanical-lock.mp3, continuing without sound
+void-stage-gears-unlocking.tsx:347 Audio file not found: /sounds/hydraulic-unlock.mp3, continuing without sound
+void-stage-gears-unlocking.tsx:347 Audio file not found: /sounds/mechanical-separation.mp3, continuing without sound
+coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2
+game.tsx:134   GET https://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/api/session/me 401 (Unauthorized)
+checkExistingSessionOrLocalStorage @ game.tsx:134
+(anonymous) @ game.tsx:119
+commitHookEffectListMount @ react-dom.development.js:23189
+commitPassiveMountOnFiber @ react-dom.development.js:24965
+commitPassiveMountEffects_complete @ react-dom.development.js:24930
+commitPassiveMountEffects_begin @ react-dom.development.js:24917
+commitPassiveMountEffects @ react-dom.development.js:24905
+flushPassiveEffectsImpl @ react-dom.development.js:27078
+flushPassiveEffects @ react-dom.development.js:27023
+commitRootImpl @ react-dom.development.js:26974
+commitRoot @ react-dom.development.js:26721
+performSyncWorkOnRoot @ react-dom.development.js:26156
+flushSyncCallbacks @ react-dom.development.js:12042
+(anonymous) @ react-dom.development.js:25690
+game.tsx:172 💭 No existing session found - user will need to authenticate with Coinbase wallet
+coinbase-auth.tsx:109 🟡 handleWalletConnect called - starting wallet connection process
+coinbase-auth.tsx:116 📋 Project ID available: true Length: 36
+coinbase-auth.tsx:118 🔍 Available connectors: (2) [{…}, {…}]
+coinbase-auth.tsx:125 🎯 Found CDP connector: {name: 'CDP', id: 'cdp-embedded-wallet', type: 'injected'}
+coinbase-auth.tsx:132 🚀 Attempting to connect with CDP connector...
+coinbase-auth.tsx:133 📍 Connection parameters: {connectorName: 'CDP', chainId: 8453}
+coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2
+coinbase-auth.tsx:144 ✅ Connection result: undefined
+coinbase-auth.tsx:173 🏁 handleWalletConnect finished
+2coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2
+coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2
+coinbase-auth.tsx:109 🟡 handleWalletConnect called - starting wallet connection process
+coinbase-auth.tsx:116 📋 Project ID available: true Length: 36
+coinbase-auth.tsx:118 🔍 Available connectors: (2) [{…}, {…}]
+coinbase-auth.tsx:125 🎯 Found CDP connector: {name: 'CDP', id: 'cdp-embedded-wallet', type: 'injected'}
+coinbase-auth.tsx:132 🚀 Attempting to connect with CDP connector...
+coinbase-auth.tsx:133 📍 Connection parameters: {connectorName: 'CDP', chainId: 8453}
+coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2
+coinbase-auth.tsx:144 ✅ Connection result: undefined
+coinbase-auth.tsx:173 🏁 handleWalletConnect finished
+2coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2
+coinbase-auth.tsx:30 🔧 CoinbaseAuth component loaded, connectors: 2

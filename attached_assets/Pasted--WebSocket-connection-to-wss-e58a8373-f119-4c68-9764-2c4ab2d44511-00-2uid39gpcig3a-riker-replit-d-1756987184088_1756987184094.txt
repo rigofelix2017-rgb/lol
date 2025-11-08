@@ -1,0 +1,1320 @@
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/?token=CQOup-byi90c' failed: 
+setupWebSocket @ client:536
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 36
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 33
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 30
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 27
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 24
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 21
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 18
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 15
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: a
+ 🎮 KEYS PRESSED: Array(1)
+ ⬅️ MOVE LEFT to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY UP: a
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY DOWN: w
+ 🎮 KEYS PRESSED: Array(1)
+ ⬆️ MOVE UP to 18
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 15
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: w
+ 🎮 KEYS PRESSED: Array(1)
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: w
+ 🎮 KEYS PRESSED: Array(1)
+ ⬆️ MOVE UP to 12
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: w
+ 🎮 KEYS PRESSED: Array(1)
+ 🎮 KEY UP: w
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY DOWN: d
+ 🎮 KEYS PRESSED: Array(1)
+ ➡️ MOVE RIGHT to 15
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 18
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 21
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 24
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY UP: d
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY DOWN: s
+ 🎮 KEYS PRESSED: Array(1)
+ ⬇️ MOVE DOWN to 15
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬇️ MOVE DOWN to 18
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬇️ MOVE DOWN to 21
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬇️ MOVE DOWN to 24
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬇️ MOVE DOWN to 27
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ⬇️ MOVE DOWN to 30
+ ✅ POSITION UPDATE: Object
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9
+ 📡 NETWORK UPDATE SENT: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY UP: s
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY DOWN: unidentified
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY UP: unidentified
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY UP: f12
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY DOWN: f12
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+ 🎮 KEY UP: f12
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: Object
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at Object
+game.ts:75 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+game.ts:83 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}
+ 🎨 RENDER: called, players: 1 currentPlayer: {x: 24, y: 30}
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at {x: 24, y: 30}

@@ -1,0 +1,777 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(195 100% 80%);
+  --card: hsl(240 100% 3%);
+  --card-foreground: hsl(195 100% 80%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(195 100% 80%);
+  --primary: hsl(195 100% 80%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(60 100% 50%);
+  --secondary-foreground: hsl(0 0% 0%);
+  --muted: hsl(0 0% 20%);
+  --muted-foreground: hsl(195 100% 80%);
+  --accent: hsl(180 100% 50%);
+  --accent-foreground: hsl(0 0% 0%);
+  --destructive: hsl(0 100% 50%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(0 0% 20%);
+  --input: hsl(240 100% 3%);
+  --ring: hsl(195 100% 80%);
+  --chart-1: hsl(203.8863 88.2845% 53.1373%);
+  --chart-2: hsl(159.7826 100% 36.0784%);
+  --chart-3: hsl(42.0290 92.8251% 56.2745%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(240 100% 3%);
+  --sidebar-foreground: hsl(195 100% 80%);
+  --sidebar-primary: hsl(195 100% 80%);
+  --sidebar-primary-foreground: hsl(0 0% 0%);
+  --sidebar-accent: hsl(180 100% 50%);
+  --sidebar-accent-foreground: hsl(0 0% 0%);
+  --sidebar-border: hsl(0 0% 20%);
+  --sidebar-ring: hsl(195 100% 80%);
+  --font-sans: "Orbitron", "Courier New", monospace;
+  --font-serif: "Orbitron", "Courier New", monospace;
+  --font-mono: "Orbitron", "Courier New", monospace;
+  --radius: 0px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(240 100% 50% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(240 100% 50% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(240 100% 50% / 0.00), 0px 1px 2px -1px hsl(240 100% 50% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(240 100% 50% / 0.00), 0px 1px 2px -1px hsl(240 100% 50% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(240 100% 50% / 0.00), 0px 2px 4px -1px hsl(240 100% 50% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(240 100% 50% / 0.00), 0px 4px 6px -1px hsl(240 100% 50% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(240 100% 50% / 0.00), 0px 8px 10px -1px hsl(240 100% 50% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(240 100% 50% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  
+  /* Vintage HUD Color Palette */
+  --retro-green: hsl(195 100% 80%);
+  --retro-darkgreen: hsl(240 100% 3%);
+  --retro-amber: hsl(60 100% 50%);
+  --retro-cyan: hsl(180 100% 50%);
+  --retro-black: hsl(0 0% 0%);
+  --retro-gray: hsl(0 0% 20%);
+  --vintage-glow-cyan: hsl(180 100% 60%);
+  --vintage-glow-green: hsl(120 100% 50%);
+  --vintage-warning: hsl(30 100% 50%);
+  --vintage-error: hsl(0 100% 60%);
+  --vintage-panel-dark: hsl(210 30% 8%);
+  --vintage-panel-light: hsl(210 20% 15%);
+  --vintage-bezel: hsl(210 15% 25%);
+  
+  /* Vintage 3D Shadow System */
+  --shadow-3d-raised: 
+    inset 0 2px 4px rgba(255,255,255,0.2),
+    inset 0 -2px 4px rgba(0,0,0,0.4),
+    0 4px 8px rgba(0,0,0,0.5);
+    
+  --shadow-3d-inset: 
+    inset 0 4px 8px rgba(0,0,0,0.6),
+    inset 0 -2px 4px rgba(0,0,0,0.3),
+    0 1px 2px rgba(255,255,255,0.1);
+    
+  --shadow-3d-button: 
+    inset 0 2px 2px rgba(255,255,255,0.3),
+    inset 0 -2px 2px rgba(0,0,0,0.3),
+    0 2px 4px rgba(0,0,0,0.4);
+    
+  --shadow-3d-button-pressed: 
+    inset 0 -1px 1px rgba(255,255,255,0.2),
+    inset 0 2px 3px rgba(0,0,0,0.4);
+    
+  --shadow-glow-cyan: 0 0 20px rgba(0,255,255,0.6), 0 0 40px rgba(0,255,255,0.3);
+  --shadow-glow-green: 0 0 20px rgba(0,255,0,0.6), 0 0 40px rgba(0,255,0,0.3);
+  --shadow-glow-amber: 0 0 20px rgba(255,170,0,0.6), 0 0 40px rgba(255,170,0,0.3);
+
+  /* Mobile Layout System */
+  /* Dynamic viewport units - updated via JS */
+  --vh: 1vh;
+  --vw: 1vw;
+  
+  /* Safe area insets - fallback to 0, updated via JS */
+  --safe-area-top: env(safe-area-inset-top, 0px);
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-left: env(safe-area-inset-left, 0px);
+  --safe-area-right: env(safe-area-inset-right, 0px);
+  
+  /* Z-index scale for layered mobile UI */
+  --z-game-canvas: 1;
+  --z-game-ui: 10;
+  --z-mobile-hud: 20;
+  --z-navigation: 30;
+  --z-chat-overlay: 40;
+  --z-modal-overlay: 50;
+  --z-toast: 60;
+  
+  /* Mobile-specific measurements - responsive */
+  --mobile-nav-height: clamp(48px, 6vh, 72px);
+  --mobile-hud-padding: clamp(8px, 2vw, 16px);
+  --touch-target-min: clamp(44px, 6vw, 56px);
+  --mobile-breakpoint: 768px;
+  --mobile-fab-size: clamp(48px, 7vw, 60px);
+  --mobile-fab-item-size: clamp(44px, 5.5vw, 50px);
+}
+
+/* Vintage HUD 3D Effects & Animations */
+@keyframes scan-lines {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 10px; }
+}
+
+@keyframes crt-flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.98; }
+}
+
+@keyframes radar-sweep {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes hologram-glitch {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-2px); }
+  40% { transform: translateX(2px); }
+  60% { transform: translateX(-1px); }
+  80% { transform: translateX(1px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.8; filter: brightness(1.2); }
+}
+
+@keyframes typing-cursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* 3D Spinning VOID Banner */
+.void-banner {
+  position: absolute;
+  top: 4rem;
+  left: 0.5rem;
+  z-index: 40;
+  pointer-events: none;
+}
+
+.void-3d {
+  perspective: 600px;
+}
+
+.void-text {
+  font-family: var(--font-mono);
+  color: var(--retro-green);
+  text-shadow: 0 0 6px var(--retro-green), 
+               0 0 12px var(--retro-green), 
+               0 0 18px hsl(180 100% 50% / 0.25);
+  letter-spacing: 0.08em;
+  transform-style: preserve-3d;
+  will-change: transform;
+  animation: void-spin 10s linear infinite;
+  font-weight: 700;
+  font-size: clamp(12px, 2vw, 18px);
+  display: inline-block;
+}
+
+@keyframes void-spin {
+  from {
+    transform: rotateY(0deg) rotateX(10deg) translateZ(0);
+  }
+  to {
+    transform: rotateY(360deg) rotateX(10deg) translateZ(0);
+  }
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .void-text {
+    animation: none;
+    transform: rotateX(10deg);
+  }
+}
+
+/* Void Splash Screen Utilities */
+.bg-gradient-radial {
+  background: radial-gradient(circle, var(--tw-gradient-stops));
+}
+
+/* Additional animation for blinking cursor */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.blink {
+  animation: blink 1s infinite;
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(195 100% 80%);
+  --card: hsl(240 100% 3%);
+  --card-foreground: hsl(195 100% 80%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(195 100% 80%);
+  --primary: hsl(195 100% 80%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(60 100% 50%);
+  --secondary-foreground: hsl(0 0% 0%);
+  --muted: hsl(0 0% 20%);
+  --muted-foreground: hsl(195 100% 80%);
+  --accent: hsl(180 100% 50%);
+  --accent-foreground: hsl(0 0% 0%);
+  --destructive: hsl(0 100% 50%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(0 0% 20%);
+  --input: hsl(240 100% 3%);
+  --ring: hsl(195 100% 80%);
+  --chart-1: hsl(203.8863 88.2845% 53.1373%);
+  --chart-2: hsl(159.7826 100% 36.0784%);
+  --chart-3: hsl(42.0290 92.8251% 56.2745%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(240 100% 3%);
+  --sidebar-foreground: hsl(195 100% 80%);
+  --sidebar-primary: hsl(195 100% 80%);
+  --sidebar-primary-foreground: hsl(0 0% 0%);
+  --sidebar-accent: hsl(180 100% 50%);
+  --sidebar-accent-foreground: hsl(0 0% 0%);
+  --sidebar-border: hsl(0 0% 20%);
+  --sidebar-ring: hsl(195 100% 80%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .pixel-perfect {
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+  }
+
+  /* Mobile Layout Shell */
+  .mobile-layout-shell {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: calc(var(--vh) * 100);
+    
+    /* Prevent iOS zooming and context menus */
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    
+    /* Safe area handling */
+    padding-top: var(--safe-area-top);
+    padding-bottom: var(--safe-area-bottom);
+    padding-left: var(--safe-area-left);
+    padding-right: var(--safe-area-right);
+    
+    /* Prevent overscroll bounce */
+    overscroll-behavior: none;
+  }
+
+  /* Touch behavior controls */
+  .touch-none {
+    touch-action: none;
+  }
+  
+  .touch-pan-y {
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .touch-manipulation {
+    touch-action: manipulation;
+  }
+
+  /* Mobile HUD container */
+  .mobile-hud {
+    position: fixed;
+    top: var(--safe-area-top);
+    left: var(--safe-area-left);
+    right: var(--safe-area-right);
+    bottom: var(--safe-area-bottom);
+    pointer-events: none;
+    z-index: var(--z-mobile-hud);
+    padding: var(--mobile-hud-padding);
+    /* Ensure proper stacking context */
+    contain: layout;
+  }
+
+  .mobile-hud > * {
+    pointer-events: auto;
+  }
+
+  /* Touch targets - responsive */
+  .touch-target {
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+  }
+  
+  /* Responsive touch targets for different screen sizes */
+  @media (max-width: 480px) {
+    .touch-target {
+      min-width: 48px;
+      min-height: 48px;
+    }
+  }
+  
+  @media (min-width: 481px) and (max-width: 768px) {
+    .touch-target {
+      min-width: 52px;
+      min-height: 52px;
+    }
+  }
+
+  /* Mobile navigation - responsive */
+  .mobile-nav {
+    position: fixed;
+    bottom: var(--safe-area-bottom);
+    left: var(--safe-area-left);
+    right: var(--safe-area-right);
+    height: var(--mobile-nav-height);
+    z-index: var(--z-navigation);
+    background: var(--retro-black);
+    border-top: clamp(1px, 0.3vw, 3px) solid var(--retro-green);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    /* Ensure proper stacking and prevent content overflow */
+    box-sizing: border-box;
+    contain: layout style;
+  }
+  
+  .mobile-nav .nav-button {
+    font-size: clamp(10px, 2.2vw, 13px);
+    padding: clamp(2px, 0.8vw, 6px);
+    gap: clamp(2px, 0.5vw, 4px);
+  }
+  
+  .mobile-nav .nav-icon {
+    width: clamp(16px, 3.5vw, 22px);
+    height: clamp(16px, 3.5vw, 22px);
+  }
+
+  /* Overlay containers */
+  .mobile-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-chat-overlay);
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+
+  .mobile-overlay-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    max-height: 90vh;
+    background: var(--retro-black);
+    border-top: 2px solid var(--retro-green);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    transform: translateY(100%);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .mobile-overlay-content.open {
+    transform: translateY(0);
+  }
+
+  /* FAB (Floating Action Button) styles */
+  .mobile-fab {
+    position: fixed;
+    bottom: calc(var(--safe-area-bottom) + clamp(16px, 4vw, 24px));
+    right: calc(var(--safe-area-right) + clamp(16px, 4vw, 24px));
+    z-index: var(--z-navigation);
+    /* Ensure FAB respects safe areas */
+    contain: layout;
+  }
+  
+  .mobile-fab-main {
+    width: var(--mobile-fab-size);
+    height: var(--mobile-fab-size);
+  }
+  
+  .mobile-fab-item {
+    width: var(--mobile-fab-item-size);
+    height: var(--mobile-fab-item-size);
+  }
+  
+  /* FAB animations */
+  @keyframes slideInScale {
+    0% {
+      opacity: 0;
+      transform: translateY(20px) scale(0.8);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  .fab-slide-in {
+    animation: slideInScale 0.2s ease-out forwards;
+  }
+  
+  /* Navigation style switching based on screen size */
+  @media (max-height: 600px) and (orientation: landscape) {
+    .mobile-nav {
+      height: clamp(40px, 5vh, 52px);
+    }
+    
+    .mobile-nav .nav-button {
+      font-size: clamp(9px, 2vw, 11px);
+      padding: clamp(1px, 0.5vw, 3px);
+    }
+    
+    .mobile-nav .nav-icon {
+      width: clamp(14px, 3vw, 18px);
+      height: clamp(14px, 3vw, 18px);
+    }
+  }
+  
+  /* Very small screens optimization */
+  @media (max-height: 640px) {
+    :root {
+      --mobile-nav-height: clamp(44px, 5.5vh, 64px);
+      --touch-target-min: clamp(40px, 5.5vw, 50px);
+    }
+    
+    .mobile-nav .nav-button {
+      font-size: clamp(9px, 2vw, 12px);
+      padding: clamp(1px, 0.6vw, 4px);
+    }
+  }
+  
+  /* Ultra-compact for very short screens */
+  @media (max-height: 568px) {
+    :root {
+      --mobile-nav-height: clamp(40px, 5vh, 56px);
+    }
+    
+    .mobile-nav .nav-button {
+      font-size: clamp(8px, 1.8vw, 10px);
+      padding: clamp(1px, 0.4vw, 2px);
+      gap: clamp(1px, 0.3vw, 2px);
+    }
+    
+    .mobile-nav .nav-icon {
+      width: clamp(12px, 2.8vw, 16px);
+      height: clamp(12px, 2.8vw, 16px);
+    }
+  }
+  
+  /* Prevent zoom on inputs for iOS */
+  input, textarea, select {
+    font-size: 16px;
+  }
+
+  /* Vintage 3D Panel Effects */
+  .vintage-panel-raised {
+    background: linear-gradient(135deg, var(--vintage-panel-light) 0%, var(--vintage-panel-dark) 100%);
+    border: 2px solid var(--vintage-bezel);
+    box-shadow: var(--shadow-3d-raised);
+    position: relative;
+  }
+  
+  .vintage-panel-inset {
+    background: linear-gradient(135deg, var(--vintage-panel-dark) 0%, hsl(210 40% 5%) 100%);
+    border: 2px solid hsl(210 20% 12%);
+    box-shadow: var(--shadow-3d-inset);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .vintage-panel-inset::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      transparent 50%,
+      rgba(0, 255, 255, 0.02) 50%
+    );
+    background-size: 100% 4px;
+    animation: scan-lines 8s linear infinite;
+    pointer-events: none;
+  }
+  
+  /* Vintage CRT Screen Effect */
+  .vintage-screen {
+    @apply vintage-panel-inset;
+    position: relative;
+  }
+  
+  .vintage-screen::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.4) 100%),
+      linear-gradient(0deg, rgba(0,255,255,0.03) 50%, transparent 50%);
+    background-size: 100% 100%, 100% 2px;
+    animation: crt-flicker 4s ease-in-out infinite;
+    pointer-events: none;
+  }
+  
+  /* Vintage 3D Button */
+  .vintage-button {
+    @apply font-mono font-bold uppercase transition-all duration-100;
+    background: linear-gradient(135deg, hsl(210 25% 18%) 0%, hsl(210 30% 12%) 100%);
+    border: 2px solid var(--vintage-bezel);
+    box-shadow: var(--shadow-3d-button);
+    color: var(--vintage-glow-cyan) !important;
+    text-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+    position: relative;
+    transform: translateY(0);
+  }
+  
+  .vintage-button:hover {
+    background: linear-gradient(135deg, hsl(210 25% 22%) 0%, hsl(210 30% 15%) 100%);
+    box-shadow: var(--shadow-3d-button), var(--shadow-glow-cyan);
+    transform: translateY(-1px);
+    color: var(--vintage-glow-cyan) !important;
+  }
+  
+  .vintage-button:active {
+    box-shadow: var(--shadow-3d-button-pressed);
+    transform: translateY(1px);
+    color: var(--vintage-glow-cyan) !important;
+  }
+  
+  /* Ensure vintage-button overrides shadcn button styles with higher specificity */
+  button.vintage-button,
+  .vintage-button[type="button"] {
+    color: var(--vintage-glow-cyan) !important;
+  }
+  
+  button.vintage-button:hover,
+  .vintage-button[type="button"]:hover {
+    color: var(--vintage-glow-cyan) !important;
+  }
+  
+  button.vintage-button:active,
+  .vintage-button[type="button"]:active {
+    color: var(--vintage-glow-cyan) !important;
+  }
+  
+  /* Keep old retro-button for backwards compatibility */
+  .retro-button {
+    @apply border-2 border-retro-green bg-retro-black text-retro-green font-mono font-bold uppercase transition-all duration-100;
+  }
+
+  .retro-button:hover {
+    @apply bg-retro-green text-retro-black;
+    box-shadow: 0 0 10px var(--retro-green);
+  }
+
+  .retro-button:active {
+    transform: scale(0.98);
+  }
+  
+  /* Vintage Text Effects */
+  .vintage-text-3d {
+    text-shadow: 
+      1px 1px 0 rgba(0,0,0,0.8),
+      2px 2px 0 rgba(0,0,0,0.6),
+      3px 3px 0 rgba(0,0,0,0.4),
+      4px 4px 8px rgba(0,0,0,0.8),
+      0 0 20px currentColor;
+  }
+  
+  .vintage-glow-text {
+    text-shadow: 0 0 8px currentColor, 0 0 16px currentColor, 0 0 24px currentColor;
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+  
+  /* Vintage HUD Frame */
+  .vintage-hud-frame {
+    @apply vintage-panel-raised;
+    border-width: 3px;
+    border-image: linear-gradient(
+      135deg,
+      var(--vintage-bezel) 0%,
+      hsl(210 10% 40%) 50%,
+      var(--vintage-bezel) 100%
+    ) 1;
+  }
+  
+  /* Vintage Radar Display */
+  .vintage-radar {
+    @apply vintage-panel-inset;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .vintage-radar::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent 50%, rgba(0,255,255,0.2) 100%);
+    transform-origin: 0 0;
+    animation: radar-sweep 4s linear infinite;
+  }
+  
+  .vintage-radar::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    height: 90%;
+    border: 1px solid rgba(0,255,255,0.3);
+    border-radius: 50%;
+  }
+
+  .scanline {
+    background: linear-gradient(
+      transparent 50%,
+      rgba(0, 255, 0, 0.1) 50%
+    );
+    background-size: 100% 4px;
+  }
+
+  .grass-pattern {
+    background-image: 
+      radial-gradient(circle at 20% 50%, #228B22 2px, transparent 2px),
+      radial-gradient(circle at 80% 70%, #32CD32 1px, transparent 1px),
+      radial-gradient(circle at 40% 20%, #006400 1px, transparent 1px);
+    background-size: 40px 40px, 30px 30px, 25px 25px;
+    background-color: #0F5A0F;
+  }
+
+  .chat-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--retro-green) var(--retro-black);
+  }
+
+  .chat-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .chat-scroll::-webkit-scrollbar-track {
+    background: var(--retro-black);
+  }
+
+  .chat-scroll::-webkit-scrollbar-thumb {
+    background: var(--retro-green);
+    border: 1px solid var(--retro-green);
+  }
+
+  .blink {
+    animation: blink 1s infinite;
+  }
+
+  @keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+  }
+
+  @media (max-width: 768px) {
+    .game-world {
+      width: 100vw !important;
+      height: calc(var(--vh, 1vh) * 100) !important;
+    }
+    
+    .chat-container {
+      width: 100% !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      height: 40vh !important;
+    }
+  }
+}
+
+@layer utilities {
+  .retro-green {
+    color: var(--retro-green);
+  }
+  
+  .bg-retro-green {
+    background-color: var(--retro-green);
+  }
+  
+  .border-retro-green {
+    border-color: var(--retro-green);
+  }
+  
+  .retro-darkgreen {
+    color: var(--retro-darkgreen);
+  }
+  
+  .bg-retro-darkgreen {
+    background-color: var(--retro-darkgreen);
+  }
+  
+  .retro-amber {
+    color: var(--retro-amber);
+  }
+  
+  .bg-retro-amber {
+    background-color: var(--retro-amber);
+  }
+  
+  .retro-cyan {
+    color: var(--retro-cyan);
+  }
+  
+  .bg-retro-cyan {
+    background-color: var(--retro-cyan);
+  }
+  
+  .retro-black {
+    color: var(--retro-black);
+  }
+  
+  .bg-retro-black {
+    background-color: var(--retro-black);
+  }
+  
+  .retro-gray {
+    color: var(--retro-gray);
+  }
+  
+  .bg-retro-gray {
+    background-color: var(--retro-gray);
+  }
+}

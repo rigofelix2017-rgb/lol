@@ -1,0 +1,1963 @@
+ WebSocket connection to 'wss://e58a8373-f119-4c68-9764-2c4ab2d44511-00-2uid39gpcig3a.riker.replit.dev/?token=pTJueYtcorXA' failed: 
+setupWebSocket @ client:536
+client:536 Uncaught (in promise) 
+ Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+ WebSocket connected
+ 📷 CAMERA UPDATE: player at (195, 24) camera from (0, 0) to (-473, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (195, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (195, 24)
+ 🖼️ DRAW COORDS: world (195, 24) camera (-473, -222) screen (668, 246)
+ 🎮 KEY DOWN: d
+ 🎮 KEYS PRESSED: Array(1)
+ ➡️ MOVE RIGHT to 198
+ ✅ POSITION UPDATE: (198, 24)
+ 📷 CAMERA UPDATE: player at (198, 24) camera from (-473, -222) to (-470, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (198, 24)
+ 📡 NETWORK UPDATE SENT: (198, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (198, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (198, 24)
+ 🖼️ DRAW COORDS: world (198, 24) camera (-470, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (198, 24) camera from (-470, -222) to (-470, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (198, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (198, 24)
+ 🖼️ DRAW COORDS: world (198, 24) camera (-470, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 201
+ ✅ POSITION UPDATE: (201, 24)
+ 📷 CAMERA UPDATE: player at (201, 24) camera from (-470, -222) to (-467, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (201, 24)
+ 📡 NETWORK UPDATE SENT: (201, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (201, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (201, 24)
+ 🖼️ DRAW COORDS: world (201, 24) camera (-467, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (201, 24) camera from (-467, -222) to (-467, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (201, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (201, 24)
+ 🖼️ DRAW COORDS: world (201, 24) camera (-467, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 204
+ ✅ POSITION UPDATE: (204, 24)
+ 📷 CAMERA UPDATE: player at (204, 24) camera from (-467, -222) to (-464, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (204, 24)
+ 📡 NETWORK UPDATE SENT: (204, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (204, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (204, 24)
+ 🖼️ DRAW COORDS: world (204, 24) camera (-464, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (204, 24) camera from (-464, -222) to (-464, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (204, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (204, 24)
+ 🖼️ DRAW COORDS: world (204, 24) camera (-464, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 207
+ ✅ POSITION UPDATE: (207, 24)
+ 📷 CAMERA UPDATE: player at (207, 24) camera from (-464, -222) to (-461, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (207, 24)
+ 📡 NETWORK UPDATE SENT: (207, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (207, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (207, 24)
+ 🖼️ DRAW COORDS: world (207, 24) camera (-461, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (207, 24) camera from (-461, -222) to (-461, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (207, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (207, 24)
+ 🖼️ DRAW COORDS: world (207, 24) camera (-461, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 210
+ ✅ POSITION UPDATE: (210, 24)
+ 📷 CAMERA UPDATE: player at (210, 24) camera from (-461, -222) to (-458, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (210, 24)
+ 📡 NETWORK UPDATE SENT: (210, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (210, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (210, 24)
+ 🖼️ DRAW COORDS: world (210, 24) camera (-458, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (210, 24) camera from (-458, -222) to (-458, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (210, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (210, 24)
+ 🖼️ DRAW COORDS: world (210, 24) camera (-458, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 213
+ ✅ POSITION UPDATE: (213, 24)
+ 📷 CAMERA UPDATE: player at (213, 24) camera from (-458, -222) to (-455, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (213, 24)
+ 📡 NETWORK UPDATE SENT: (213, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (213, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (213, 24)
+ 🖼️ DRAW COORDS: world (213, 24) camera (-455, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (213, 24) camera from (-455, -222) to (-455, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (213, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (213, 24)
+ 🖼️ DRAW COORDS: world (213, 24) camera (-455, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 216
+ ✅ POSITION UPDATE: (216, 24)
+ 📷 CAMERA UPDATE: player at (216, 24) camera from (-455, -222) to (-452, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (216, 24)
+ 📡 NETWORK UPDATE SENT: (216, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (216, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (216, 24)
+ 🖼️ DRAW COORDS: world (216, 24) camera (-452, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (216, 24) camera from (-452, -222) to (-452, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (216, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (216, 24)
+ 🖼️ DRAW COORDS: world (216, 24) camera (-452, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 219
+ ✅ POSITION UPDATE: (219, 24)
+ 📷 CAMERA UPDATE: player at (219, 24) camera from (-452, -222) to (-449, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (219, 24)
+ 📡 NETWORK UPDATE SENT: (219, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (219, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (219, 24)
+ 🖼️ DRAW COORDS: world (219, 24) camera (-449, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (219, 24) camera from (-449, -222) to (-449, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (219, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (219, 24)
+ 🖼️ DRAW COORDS: world (219, 24) camera (-449, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 222
+ ✅ POSITION UPDATE: (222, 24)
+ 📷 CAMERA UPDATE: player at (222, 24) camera from (-449, -222) to (-446, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (222, 24)
+ 📡 NETWORK UPDATE SENT: (222, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (222, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (222, 24)
+ 🖼️ DRAW COORDS: world (222, 24) camera (-446, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (222, 24) camera from (-446, -222) to (-446, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (222, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (222, 24)
+ 🖼️ DRAW COORDS: world (222, 24) camera (-446, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 225
+ ✅ POSITION UPDATE: (225, 24)
+ 📷 CAMERA UPDATE: player at (225, 24) camera from (-446, -222) to (-443, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (225, 24)
+ 📡 NETWORK UPDATE SENT: (225, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (225, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (225, 24)
+ 🖼️ DRAW COORDS: world (225, 24) camera (-443, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (225, 24) camera from (-443, -222) to (-443, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (225, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (225, 24)
+ 🖼️ DRAW COORDS: world (225, 24) camera (-443, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 228
+ ✅ POSITION UPDATE: (228, 24)
+ 📷 CAMERA UPDATE: player at (228, 24) camera from (-443, -222) to (-440, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (228, 24)
+ 📡 NETWORK UPDATE SENT: (228, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (228, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (228, 24)
+ 🖼️ DRAW COORDS: world (228, 24) camera (-440, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (228, 24) camera from (-440, -222) to (-440, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (228, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (228, 24)
+ 🖼️ DRAW COORDS: world (228, 24) camera (-440, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 231
+ ✅ POSITION UPDATE: (231, 24)
+ 📷 CAMERA UPDATE: player at (231, 24) camera from (-440, -222) to (-437, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (231, 24)
+ 📡 NETWORK UPDATE SENT: (231, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (231, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (231, 24)
+ 🖼️ DRAW COORDS: world (231, 24) camera (-437, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (231, 24) camera from (-437, -222) to (-437, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (231, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (231, 24)
+ 🖼️ DRAW COORDS: world (231, 24) camera (-437, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 234
+ ✅ POSITION UPDATE: (234, 24)
+ 📷 CAMERA UPDATE: player at (234, 24) camera from (-437, -222) to (-434, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (234, 24)
+ 📡 NETWORK UPDATE SENT: (234, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (234, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (234, 24)
+ 🖼️ DRAW COORDS: world (234, 24) camera (-434, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (234, 24) camera from (-434, -222) to (-434, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (234, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (234, 24)
+ 🖼️ DRAW COORDS: world (234, 24) camera (-434, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 237
+ ✅ POSITION UPDATE: (237, 24)
+ 📷 CAMERA UPDATE: player at (237, 24) camera from (-434, -222) to (-431, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (237, 24)
+ 📡 NETWORK UPDATE SENT: (237, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (237, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (237, 24)
+ 🖼️ DRAW COORDS: world (237, 24) camera (-431, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (237, 24) camera from (-431, -222) to (-431, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (237, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (237, 24)
+ 🖼️ DRAW COORDS: world (237, 24) camera (-431, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 240
+ ✅ POSITION UPDATE: (240, 24)
+ 📷 CAMERA UPDATE: player at (240, 24) camera from (-431, -222) to (-428, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (240, 24)
+ 📡 NETWORK UPDATE SENT: (240, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (240, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (240, 24)
+ 🖼️ DRAW COORDS: world (240, 24) camera (-428, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (240, 24) camera from (-428, -222) to (-428, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (240, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (240, 24)
+ 🖼️ DRAW COORDS: world (240, 24) camera (-428, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ ➡️ MOVE RIGHT to 243
+ ✅ POSITION UPDATE: (243, 24)
+ 📷 CAMERA UPDATE: player at (243, 24) camera from (-428, -222) to (-425, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (243, 24)
+ 📡 NETWORK UPDATE SENT: (243, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (243, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (243, 24)
+ 🖼️ DRAW COORDS: world (243, 24) camera (-425, -222) screen (668, 246)
+ 🎮 KEY DOWN: d
+ 🎮 KEYS PRESSED: Array(1)
+ 🎮 KEY DOWN: d
+ 🎮 KEYS PRESSED: Array(1)
+ ➡️ MOVE RIGHT to 246
+ ✅ POSITION UPDATE: (246, 24)
+ 📷 CAMERA UPDATE: player at (246, 24) camera from (-425, -222) to (-422, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (246, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (246, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (246, 24)
+ 🖼️ DRAW COORDS: world (246, 24) camera (-422, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (243, 24) camera from (-422, -222) to (-425, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (243, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (243, 24)
+ 🖼️ DRAW COORDS: world (243, 24) camera (-425, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: d
+ 🎮 KEYS PRESSED: Array(1)
+ ➡️ MOVE RIGHT to 246
+ ✅ POSITION UPDATE: (246, 24)
+ 📷 CAMERA UPDATE: player at (246, 24) camera from (-425, -222) to (-422, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (246, 24)
+ 📡 NETWORK UPDATE SENT: (246, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (246, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (246, 24)
+ 🖼️ DRAW COORDS: world (246, 24) camera (-422, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (246, 24) camera from (-422, -222) to (-422, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (246, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (246, 24)
+ 🖼️ DRAW COORDS: world (246, 24) camera (-422, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY DOWN: d
+ 🎮 KEYS PRESSED: Array(1)
+ ➡️ MOVE RIGHT to 249
+ ✅ POSITION UPDATE: (249, 24)
+ 📷 CAMERA UPDATE: player at (249, 24) camera from (-422, -222) to (-419, -222) canvas size: 1336x492
+ 🔄 GAME STATE UPDATED for player: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 new position: (249, 24)
+ 📡 NETWORK UPDATE SENT: (249, 24)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 📷 CAMERA UPDATE: player at (249, 24) camera from (-419, -222) to (-419, -222) canvas size: 1336x492
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎮 GAME LOOP SETUP: Object
+ 🚀 STARTING GAME LOOP with initial position: Object
+ 🎮 KEY UP: d
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎮 KEY DOWN: f12
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎮 KEY UP: f12
+ 🎮 KEYS REMAINING: Array(0)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+game.ts:141 ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+game.ts:78 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+game.ts:86 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+game.ts:136 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ WebSocket disconnected 1005 
+ 🎮 GAME LOOP SETUP: {hasCurrentPlayer: true, currentPlayer: {…}}
+ 🚀 STARTING GAME LOOP with initial position: {localX: 249, localY: 24}
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ WebSocket connected
+ 🎮 GAME LOOP SETUP: {hasCurrentPlayer: true, currentPlayer: {…}}
+ 🚀 STARTING GAME LOOP with initial position: {localX: 249, localY: 24}
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343
+ 🎨 RENDER: called, players: 1 currentPlayer: (249, 24)
+ 🖼️ DRAWING PLAYER: 0xeec2a6f9f7b0035344239ad8cc8ec276def937c9 at (249, 24)
+ 🖼️ DRAW COORDS: world (249, 24) camera (-419, -222) screen (668, 246)
+ ❌ PLAYER OFF-SCREEN: screen coords (668, 246) canvas bounds 456x343

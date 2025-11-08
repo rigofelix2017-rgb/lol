@@ -1,0 +1,230 @@
+🎬 Animation run for state run: playing
+ 🏃 Character 0xDEVnip5d30000000000000000000000000000000: run → idle (speed: 0.0)
+ 🎬 Animation walk for state idle: paused
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2Understand this error
+ 🔗 Attempting WebSocket connection to: wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/ws
+ 🎵 SynthAudioEngine: Audio context initialized
+ 🎵 Global AudioPlayer instance created for UI sounds
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+writeCb @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+onResizeTerminal @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 64050b209c269150.js:2
+value @ 7bbcd727018fe756.js:2
+(anonymous) @ 7bbcd727018fe756.js:2
+value @ 7bbcd727018fe756.js:2
+value @ 7bbcd727018fe756.js:2
+value @ 7bbcd727018fe756.js:2
+value @ 7bbcd727018fe756.js:2
+value @ 7bbcd727018fe756.js:2
+value @ 409625c931ad32ea.js:2
+fit @ 64050b209c269150.js:2
+(anonymous) @ 64050b209c269150.js:2
+(anonymous) @ 8a1372bf669ed76a.js:2
+m @ 8a1372bf669ed76a.js:2
+y @ 8a1372bf669ed76a.js:2
+b @ 8a1372bf669ed76a.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+apply @ 949b7fd6ce954b3c.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+u @ 6dc7a950438d7a9e.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+o @ d5bdd12c60d9ebec.js:2
+setTimeout
+(anonymous) @ d5bdd12c60d9ebec.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+r @ d2e5a9e6ccfd52d5.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error
+591 log entries are not shown.Understand this warning
+ 🚀 Valid session found - auto-skipping all intros
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+apply @ 949b7fd6ce954b3c.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+u @ 6dc7a950438d7a9e.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+o @ d5bdd12c60d9ebec.js:2
+setTimeout
+(anonymous) @ d5bdd12c60d9ebec.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+r @ d2e5a9e6ccfd52d5.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error
+ ✅ WebSocket connected to: wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/ws
+ 🎮 Auto-reconnecting to game with session
+ 🎵 Initializing global audio player...
+ BJS - [19:44:25]: Babylon.js v8.34.0 - WebGL2 - Parallel shader compilation
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+apply @ 949b7fd6ce954b3c.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+u @ 6dc7a950438d7a9e.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error
+ ✅ Scene initialized with minimal lighting (2 base lights + up to 7 from city)
+ 🎵 SynthAudioEngine: Audio context initialized
+ 🌃 Creating cyberpunk city environment...
+ 🏙️ Generating optimized cyberpunk city...
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+apply @ 949b7fd6ce954b3c.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+u @ 6dc7a950438d7a9e.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+o @ d5bdd12c60d9ebec.js:2
+setTimeout
+(anonymous) @ d5bdd12c60d9ebec.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+r @ d2e5a9e6ccfd52d5.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error
+ ✅ Created 84 streetlight poles with only 6 actual point lights
+ ✅ Cyberpunk city atmospheric effects applied (fog only, no extra lights)
+ ✅ Cyberpunk city generated: {buildings: 4, roads: 12, streetLights: 84}
+ Loading for sale sign model...
+ 🎉 WebSocket handshake completed - received first message
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+apply @ 949b7fd6ce954b3c.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+u @ 6dc7a950438d7a9e.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+o @ d5bdd12c60d9ebec.js:2
+setTimeout
+(anonymous) @ d5bdd12c60d9ebec.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+r @ d2e5a9e6ccfd52d5.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error
+ For sale sign model loaded successfully 5 meshes
+949b7fd6ce954b3c.js:2 WebSocket is already in CLOSING or CLOSED state.
+value @ 949b7fd6ce954b3c.js:2
+ez @ 949b7fd6ce954b3c.js:2
+value @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+(anonymous) @ 949b7fd6ce954b3c.js:2
+apply @ 949b7fd6ce954b3c.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+e @ 33ddb2aa5c45a58a.js:2
+s @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ 33ddb2aa5c45a58a.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+u @ 6dc7a950438d7a9e.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+o @ d5bdd12c60d9ebec.js:2
+setTimeout
+(anonymous) @ d5bdd12c60d9ebec.js:2
+(anonymous) @ 6dc7a950438d7a9e.js:2
+(anonymous) @ d2e5a9e6ccfd52d5.js:2
+r @ d2e5a9e6ccfd52d5.js:2
+o @ d5bdd12c60d9ebec.js:2Understand this error

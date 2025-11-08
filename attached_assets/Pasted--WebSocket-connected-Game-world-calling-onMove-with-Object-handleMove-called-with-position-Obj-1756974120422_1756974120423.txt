@@ -1,0 +1,213 @@
+ WebSocket connected
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+ handleMove called with position: Object
+ Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+ Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 Game world calling onMove with: Object
+index-DWwOC9nc.js:78 handleMove called with position: Object
+index-DWwOC9nc.js:78 Updating position for player: 0x5b98cd48047f7d62270be31c8543207716961eb4
+index-DWwOC9nc.js:78 WebSocket disconnected 1005 
+index-DWwOC9nc.js:78 WebSocket connected

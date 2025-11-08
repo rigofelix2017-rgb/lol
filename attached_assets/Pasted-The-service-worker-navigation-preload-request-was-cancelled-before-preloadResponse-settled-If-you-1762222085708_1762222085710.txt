@@ -1,0 +1,1120 @@
+The service worker navigation preload request was cancelled before 'preloadResponse' settled. If you intend to use 'preloadResponse', use waitUntil() or respondWith() to wait for the promise to settle.Understand this error
+12The source list for the Content Security Policy directive 'default-src' contains an invalid source: ''unsafe-dynamic''. It will be ignored.Understand this error
+12The Content-Security-Policy directive 'default-src' contains 'report-uri' as a source expression. Did you want to add it as a directive and forget a semicolon?Understand this error
+12The source list for Content Security Policy directive 'default-src' contains a source with an invalid path: '/api/4509669501698048/security/?sentry_key=7eb3d90eb4660416caf507087367e67e'. The query component, including the '?', will be ignored.Understand this error
+void2:1 The source list for the Content Security Policy directive 'default-src' contains an invalid source: ''unsafe-dynamic''. It will be ignored.Understand this error
+void2:1 The Content-Security-Policy directive 'default-src' contains 'report-uri' as a source expression. Did you want to add it as a directive and forget a semicolon?Understand this error
+void2:1 The source list for Content Security Policy directive 'default-src' contains a source with an invalid path: '/api/4509669501698048/security/?sentry_key=7eb3d90eb4660416caf507087367e67e'. The query component, including the '?', will be ignored.Understand this error
+manifest.json:1  Failed to load resource: the server responded with a status of 403 ()Understand this error
+void2:1 Manifest fetch from https://replit.com/public/manifest.json failed, code 403Understand this error
+aaf3afbc59c9912f.js:2 
+      /////////////////////
+   ///////////////////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////        Curious and driven?
+  ///////////////@@@@@@@///////        Work with us!
+  ///////////////@@@@@@@///////
+  ///////////////@@@@@@@///////        https://join.replit.com/hack.with.us
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@#//////////////
+   ///////////////////////////
+      /////////////////////
+      
+aaf3afbc59c9912f.js:2 Download the Apollo DevTools for a better development experience: https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
+aaf3afbc59c9912f.js:2 [LaunchDarkly] LaunchDarkly client initialized
+aaf3afbc59c9912f.js:2 Cache data may be lost when replacing the dealContext field of a Org object.
+
+This could cause additional (usually avoidable) network requests to fetch data that were otherwise cached.
+
+To address this problem (which is not a bug in Apollo Client), either ensure all objects of type OrgDealContext have an ID or a custom merge function, or define a custom merge function for the Org.dealContext field, so InMemoryCache can safely merge these objects:
+
+  existing: {"__typename":"OrgDealContext","dealType":"default","salesContactEmail":null}
+  incoming: {"__typename":"OrgDealContext","dealType":"default"}
+
+For more information about these options, please refer to the documentation:
+
+  * Ensuring entity objects have IDs: https://go.apollo.dev/c/generating-unique-identifiers
+  * Defining custom merge functions: https://go.apollo.dev/c/merging-non-normalized-objects
+
+(anonymous) @ aaf3afbc59c9912f.js:2Understand this warning
+29262788aecf13d1.js:2 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://replit.com/public/fonts/replit-icons.woff
+ed1e693c96a75807.js:2 Error while parsing the 'sandbox' attribute: 'allow-downloads-without-user-activation' is an invalid sandbox flag.
+z @ ed1e693c96a75807.js:2Understand this error
+ed1e693c96a75807.js:2 Unrecognized feature: 'ambient-light-sensor'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'battery'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'execution-while-not-rendered'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'execution-while-out-of-viewport'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'layout-animations'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'legacy-image-formats'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'navigation-override'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'oversized-images'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'publickey-credentials'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'speaker-selection'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'unoptimized-images'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'unsized-media'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Unrecognized feature: 'pointer-lock'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Allow attribute will take precedence over 'allowfullscreen'.
+z @ ed1e693c96a75807.js:2Understand this warning
+ed1e693c96a75807.js:2 Allow attribute will take precedence over 'allowpaymentrequest'.
+z @ ed1e693c96a75807.js:2Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Error while parsing the 'sandbox' attribute: 'allow-downloads-without-user-activation' is an invalid sandbox flag.Understand this error
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'ambient-light-sensor'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'battery'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'execution-while-not-rendered'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'execution-while-out-of-viewport'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'layout-animations'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'legacy-image-formats'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'navigation-override'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'oversized-images'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'publickey-credentials'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'speaker-selection'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'unoptimized-images'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Unrecognized feature: 'unsized-media'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Allow attribute will take precedence over 'allowfullscreen'.Understand this warning
+workspace_iframe.html?initialPath=%2F&id=%3Ar25%3A:32 Allow attribute will take precedence over 'allowpaymentrequest'.Understand this warning
+replit-dev-banner.js:1  Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginUnderstand this error
+client:536 WebSocket connection to 'wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/?token=4UaGBK-cT51A' failed: 
+setupWebSocket @ client:536Understand this error
+me:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+/public/js/beacon.js:1  Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginUnderstand this error
+api.cdp.coinbase.com/platform/v2/embedded-wallet-api/projects/e7dba280-97b8-4a0b-815d-1ff2dc93106d/auth/refresh:1  Failed to load resource: the server responded with a status of 401 ()Understand this error
+api.cdp.coinbase.com/platform/v2/embedded-wallet-api/projects/e7dba280-97b8-4a0b-815d-1ff2dc93106d/auth/logout:1  Failed to load resource: the server responded with a status of 401 ()Understand this error
+me:1  Failed to load resource: the server responded with a status of 401 (Unauthorized)Understand this error
+49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/api/inventory/0xDEVhfig4f0000000000000000000000000000000/xp:1  Failed to load resource: the server responded with a status of 400 (Bad Request)Understand this error
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 35.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 275.3)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 7.5)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 90.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 30.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 450.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 4.3)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 52.5)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 45.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 891.9)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 10.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 150.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 33.7)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 123.3)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 16.4)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 226.2)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 6.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 162.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 3.3)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 82.5)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 15.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 120.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 21.4)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 400.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 47.1)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 420.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 30.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 85.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 40.0)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 115.0)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 8.6)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 412.5)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: run → walk (speed: 47.1)
+injected.js:27 🎬 Animation walk for state walk: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🏃 Character 0xDEVhfig4f0000000000000000000000000000000: walk → run (speed: 113.3)
+injected.js:27 🎬 Animation run for state run: playing
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+manifest.json:1  Failed to load resource: the server responded with a status of 403 ()Understand this error
+injected.js:27 🔍 updatePlayerMeshes: 2 players, 2 meshes, 1 characters
+injected.js:27 🔍 Processing player: 0xDEVhfig4f0000000000000000000000000000000, isVoidMonk: false, hasAnimChar: true
+injected.js:27 🔍 Processing player: 0x0000000000000000000000000000000000000001, isVoidMonk: true, hasAnimChar: false
+injected.js:27 🔗 Attempting WebSocket connection to: wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/ws
+injected.js:27 🎵 SynthAudioEngine: Audio context initialized
+injected.js:27 🎵 Global AudioPlayer instance created for UI sounds
+injected.js:27 🚀 Valid session found - auto-skipping all intros
+injected.js:27 ✅ WebSocket connected to: wss://49c35d5d-3778-4be4-af00-c4768e6ccfa2-00-1pb346rozf466.janeway.replit.dev/ws
+injected.js:27 🎮 Auto-reconnecting to game with session
+injected.js:27 🎵 Initializing global audio player...
+injected.js:27 BJS - [20:07:37]: Babylon.js v8.34.0 - WebGL2 - Parallel shader compilation
+injected.js:27 ✅ Scene initialized with minimal lighting (2 base lights + up to 7 from city)
+injected.js:27 🎵 SynthAudioEngine: Audio context initialized
+injected.js:27 🌃 Creating cyberpunk city environment...
+injected.js:27 🏙️ Generating optimized cyberpunk city...
+injected.js:27 ✅ Created 84 streetlight poles with only 6 actual point lights
+injected.js:27 ✅ Cyberpunk city atmospheric effects applied (fog only, no extra lights)
+injected.js:27 ✅ Cyberpunk city generated: {buildings: 8, roads: 12, streetLights: 84}
+injected.js:27 Loading for sale sign model...
+injected.js:27 🎉 WebSocket handshake completed - received first message
+injected.js:27 For sale sign model loaded successfully 5 meshes
